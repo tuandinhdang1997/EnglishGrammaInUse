@@ -1,0 +1,32 @@
+# Vườn ngữ pháp
+
+Web app học lại ngữ pháp động từ cho TOEIC Part 5, theo vở ghi trên lớp:
+
+1. Nội động từ / ngoại động từ
+2. Phân từ: V-ing hay V3
+3. Chủ động / bị động
+4. Động từ chính / động từ phụ
+5. Câu có who/which và liên từ
+
+Mỗi mốc có lý thuyết và bài luyện 10 câu, đúng từ 80% thì mở mốc sau. Mục "Làm nguyên đề" có các đề 60 câu (đạt từ 70%), mỗi đề có trang **Lời giải** riêng.
+
+## Chạy
+
+HTML/CSS/JS thuần, không cần build.
+
+- Mở thẳng `index.html` bằng trình duyệt, hoặc
+- Chạy bằng Docker: `docker compose up -d`, sau đó mở http://localhost:8095
+
+Tiến độ học lưu trong trình duyệt (localStorage), nên mỗi địa chỉ và mỗi máy có tiến độ riêng.
+
+## Cấu trúc
+
+| File | Nội dung |
+|---|---|
+| `js/lessons.js` | Lý thuyết và câu hỏi của 5 mốc, bài kiểm tra tổng |
+| `js/sources.js` | Câu hỏi từ 2 file bài tập trên lớp, 3 bài bổ trợ |
+| `js/practice.js` | Đề luyện 60 câu cho Mốc 1 và Mốc 2 |
+| `js/app.js` | Điều hướng, luyện tập, chấm điểm, trang lời giải |
+| `css/style.css` | Giao diện |
+
+Mỗi lần sửa CSS/JS, tăng số `?v=N` trong `index.html` để trình duyệt tải bản mới.
