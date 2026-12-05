@@ -464,5 +464,7 @@
     ]
   };
 
-  window.GRAMMAR = { LESSONS: LESSONS, FINAL: FINAL, PASS: 0.8, EXAM_PASS: 0.7, QUIZ_SIZE: 10 };
+  // MARKED_DONE: các mốc user đã học, đánh dấu sẵn là “đã qua” để mở khóa hết (user yêu cầu 05/12/2026).
+  // Id nội bộ: 1–5 là Mốc 1–5, 9 là Mốc 6. Bài mới thêm sau này không nằm trong danh sách thì vẫn tính điểm như thường.
+  window.GRAMMAR = { LESSONS: LESSONS, FINAL: FINAL, PASS: 0.8, EXAM_PASS: 0.7, QUIZ_SIZE: 10, MARKED_DONE: [1, 2, 3, 4, 5, 9] };
 })();

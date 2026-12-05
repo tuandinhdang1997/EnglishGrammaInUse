@@ -24,7 +24,8 @@
   function isSetKey(id) { return typeof id === 'string' && id.indexOf('de-') === 0; }
   function isExam(id) { return id === 'final' || isSetKey(id); }
   function passMark(id) { return Math.round((isExam(id) ? G.EXAM_PASS : G.PASS) * 100); }
-  function passed(id) { return (state.best[id] || 0) >= passMark(id); }
+  function marked(id) { return (G.MARKED_DONE || []).indexOf(id) >= 0; }   // mốc được đánh dấu sẵn là đã học
+  function passed(id) { return marked(id) || (state.best[id] || 0) >= passMark(id); }
   var EXTRA = G.EXTRA || [];
   var SETS = G.SETS || [];
   // Vị trí của bài trên lộ trình chính (-1 nếu không phải mốc chính). Số mốc hiển thị = vị trí + 1,
@@ -149,7 +150,7 @@
     var ok = passed(l.id);
     var best = state.best[l.id];
     var cls = ok ? 'done' : open ? 'open' : 'locked';
-    var status = ok ? '✅ Đã qua · ' + best + '%' : best != null ? 'Cao nhất: ' + best + '% (cần ' + passMark(l.id) + '%)' : open ? 'Chưa làm' : '🔒 Qua bài trước để mở';
+    var status = ok ? (best >= passMark(l.id) ? '✅ Đã qua · ' + best + '%' : '✅ Đã học · đánh dấu đã qua' + (best != null ? ' (cao nhất ' + best + '%)' : '')) : best != null ? 'Cao nhất: ' + best + '% (cần ' + passMark(l.id) + '%)' : open ? 'Chưa làm' : '🔒 Qua bài trước để mở';
     var isFinal = l.id === 'final';
     var buttons = open
       ? (isFinal ? '' : '<a class="btn" href="#/bai/' + l.id + '">📖 Học bài</a>') +
