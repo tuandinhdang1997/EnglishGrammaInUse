@@ -27,12 +27,20 @@
   function passed(id) { return (state.best[id] || 0) >= passMark(id); }
   var EXTRA = G.EXTRA || [];
   var SETS = G.SETS || [];
+  // Vị trí của bài trên lộ trình chính (-1 nếu không phải mốc chính). Số mốc hiển thị = vị trí + 1,
+  // không dùng id vì id 6–8 là bài bổ trợ, Mốc 6 có id 9.
+  function mainIndex(id) {
+    for (var i = 0; i < LESSONS.length; i++) if (LESSONS[i].id === id) return i;
+    return -1;
+  }
+  function mocNo(id) { return mainIndex(id) + 1; }
   function unlocked(id) {
     if (state.unlockAll) return true;
-    if (id === 'final') return passed(5);
-    if (typeof id === 'string' && id.indexOf('de-') === 0) return true; // làm nguyên đề: luôn mở
-    if (id > LESSONS.length) return true;                                 // bài bổ trợ: luôn mở
-    return id === 1 || passed(id - 1);
+    if (id === 'final') return passed(LESSONS[LESSONS.length - 1].id);
+    if (isSetKey(id)) return true;          // làm nguyên đề: luôn mở
+    var i = mainIndex(id);
+    if (i < 0) return true;                 // bài bổ trợ: luôn mở
+    return i === 0 || passed(LESSONS[i - 1].id);
   }
   function lessonById(id) {
     if (id === 'final') return G.FINAL;
@@ -98,15 +106,15 @@
     var html = topbar(false) + '<main class="wrap">' +
       '<section class="hero">' +
       '<h1>Học lại ngữ pháp động từ</h1>' +
-      '<p>5 cột mốc theo đúng vở ghi trên lớp. Mỗi bài: đọc lý thuyết → luyện 10 câu → đúng từ <b>80%</b> là mở khóa bài sau.</p>' +
+      '<p>' + LESSONS.length + ' cột mốc theo đúng vở ghi trên lớp. Mỗi bài: đọc lý thuyết → luyện 10 câu → đúng từ <b>80%</b> là mở khóa bài sau.</p>' +
       '<div class="progress big"><span style="width:' + pct + '%"></span></div>' +
       '<p class="muted">Đã qua <b>' + done + '/' + LESSONS.length + '</b> cột mốc</p>' +
       '</section><ol class="path">';
 
     LESSONS.forEach(function (l) {
-      html += milestone(l, 'Mốc ' + l.id, l.short);
+      html += milestone(l, 'Mốc ' + mocNo(l.id), l.short);
     });
-    html += milestone(G.FINAL, 'Về đích', 'Trộn câu hỏi của cả 5 bài') + '</ol>';
+    html += milestone(G.FINAL, 'Về đích', 'Trộn câu hỏi của cả ' + LESSONS.length + ' bài') + '</ol>';
 
     if (EXTRA.length) {
       html += '<h2 class="sub">🧩 Bài bổ trợ <small>luôn mở, học lúc nào cũng được</small></h2><div class="grid">' +
@@ -187,7 +195,7 @@
 
     var html = topbar('#/') + '<main class="wrap">' +
       '<section class="lesson-head"><span class="big-ico">' + l.icon + '</span><div>' +
-      '<p class="label">' + (l.extra ? 'Bài bổ trợ' : 'Mốc ' + l.id) + ' · ' + l.date + '</p><h1>' + esc(l.title) + '</h1></div></section>' +
+      '<p class="label">' + (l.extra ? 'Bài bổ trợ' : 'Mốc ' + mocNo(l.id)) + ' · ' + l.date + '</p><h1>' + esc(l.title) + '</h1></div></section>' +
       '<nav class="toc">' + l.sections.map(function (s, i) {
         return '<a href="#sec-' + i + '" data-sec="' + i + '">' + (i + 1) + '. ' + esc(s.title) + '</a>';
       }).join('') + '</nav>';
@@ -241,7 +249,7 @@
     if (z.id === 'final') return G.FINAL.title;
     if (z.isSet) return z.lesson.title;
     if (z.lesson.extra) return 'Bài bổ trợ: ' + z.lesson.title;
-    return 'Mốc ' + z.id + ': ' + z.lesson.title;
+    return 'Mốc ' + mocNo(z.id) + ': ' + z.lesson.title;
   }
 
   function viewQuestion() {
@@ -329,8 +337,9 @@
     var exam = isExam(z.id);
     var need = Math.ceil(z.qs.length * mark / 100);
     var isFinal = z.id === 'final';
-    var isMain = !isFinal && !z.isSet && !z.lesson.extra;   // chỉ 5 mốc chính mới mở khóa bài sau
-    var nextL = isMain ? (z.id < LESSONS.length ? lessonById(z.id + 1) : G.FINAL) : null;
+    var isMain = !isFinal && !z.isSet && !z.lesson.extra;   // chỉ các mốc chính mới mở khóa bài sau
+    var mi = mainIndex(z.id);
+    var nextL = isMain ? (mi < LESSONS.length - 1 ? LESSONS[mi + 1] : G.FINAL) : null;
 
     var msg = ok
       ? (isFinal ? '🎓 Bạn đã về đích! Giờ bạn đã làm được dạng câu chia động từ trong TOEIC.'
@@ -350,7 +359,7 @@
       '<p>Đúng <b>' + z.score + '/' + z.qs.length + '</b> câu · Mục tiêu: ' + mark + '%' + (prev != null ? ' · Cao nhất trước đó: ' + prev + '%' : '') + '</p>' +
       '<p class="muted">' + msg + '</p>' +
       '<div class="actions center">' +
-      (ok && nextL ? '<a class="btn big" href="' + (nextL.id === 'final' ? '#/luyen/final' : '#/bai/' + nextL.id) + '">Sang ' + (nextL.id === 'final' ? 'bài kiểm tra tổng' : 'Mốc ' + nextL.id) + ' →</a>' : '') +
+      (ok && nextL ? '<a class="btn big" href="' + (nextL.id === 'final' ? '#/luyen/final' : '#/bai/' + nextL.id) + '">Sang ' + (nextL.id === 'final' ? 'bài kiểm tra tổng' : 'Mốc ' + mocNo(nextL.id)) + ' →</a>' : '') +
       '<button class="btn ' + (exam && !ok ? 'big' : 'alt') + '" id="again">🔁 ' + (exam && !ok ? 'Làm lại đề' : 'Làm lại') + '</button>' +
       (z.isSet ? '<a class="btn ghost" href="#/giai/' + z.id.slice(3) + (z.wrong.length ? '/sai' : '') + '">📖 Lời giải cả đề</a>' : '') +
       (isFinal || z.isSet ? '' : '<a class="btn ghost" href="#/bai/' + z.id + '">📖 Ôn lý thuyết</a>') +
@@ -402,7 +411,7 @@
   }
   function topicName(id) {
     var l = lessonById(id);
-    return l ? (l.extra ? 'Bổ trợ' : 'Mốc ' + l.id) + ' · ' + l.title : '';
+    return l ? (l.extra ? 'Bổ trợ' : 'Mốc ' + mocNo(l.id)) + ' · ' + l.title : '';
   }
   function isRight(q, v) { return v === q.a || (q.also || []).indexOf(v) >= 0; }
   function fmtTime(t) {
@@ -574,6 +583,7 @@
       '<p>• Bị động = <b>be / being / been + V3</b>. <span class="muted">(Mốc 3)</span></p>' +
       '<p>• Mỗi mệnh đề chỉ có <b>1 V chính</b>. <span class="muted">(Mốc 4)</span></p>' +
       '<p>• Trong MĐQH (who/which…) cũng là V chính. Sau liên từ: có S → V chính, không có S → V phụ. <span class="muted">(Mốc 5)</span></p>' +
+      '<p>• <b>Câu đơn</b> có V chính, <b>cụm danh từ</b> thì không. Liên từ (because, although, while) + câu đơn; giới từ (because of, despite, during) + cụm danh từ. <span class="muted">(Mốc 6)</span></p>' +
       '</article></main>';
   }
 

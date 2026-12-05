@@ -7,8 +7,9 @@ Web app học lại ngữ pháp động từ cho TOEIC Part 5, theo vở ghi tr�
 3. Chủ động / bị động
 4. Động từ chính / động từ phụ
 5. Câu có who/which và liên từ
+6. Liên từ (1): câu đơn hay cụm danh từ
 
-Mỗi mốc có lý thuyết và bài luyện 10 câu, đúng từ 80% thì mở mốc sau. Mục "Làm nguyên đề" có các đề 60 câu (đạt từ 70%), mỗi đề có trang **Lời giải** riêng.
+Mỗi mốc có lý thuyết và bài luyện 10 câu, đúng từ 80% thì mở mốc sau. Mục "Làm nguyên đề" có các đề 30–65 câu (đạt từ 70%), mỗi đề có trang **Lời giải** riêng.
 
 ## Chạy
 
@@ -26,6 +27,7 @@ Tiến độ học lưu trong trình duyệt (localStorage), nên mỗi địa c
 | `js/lessons.js` | Lý thuyết và câu hỏi của 5 mốc, bài kiểm tra tổng |
 | `js/sources.js` | Câu hỏi từ 2 file bài tập trên lớp, 3 bài bổ trợ |
 | `js/practice.js` | Đề luyện 60 câu cho Mốc 1 và Mốc 2 |
+| `js/lien-tu.js` | Mốc 6 (câu đơn / cụm danh từ) và đề luyện Mốc 6 |
 | `js/app.js` | Điều hướng, luyện tập, chấm điểm, trang lời giải |
 | `css/style.css` | Giao diện |
 

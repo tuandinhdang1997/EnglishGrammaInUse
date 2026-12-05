@@ -1,0 +1,202 @@
+/* Mốc 6: Liên từ (phần 1) — phân biệt câu đơn và cụm danh từ.
+   Theo trang vở "Liên từ (Conjunction)". Phần "liên từ + câu đơn / giới từ + cụm danh từ" là phần áp dụng
+   viết thêm cho dạng câu TOEIC Part 5. Câu hỏi do Claude tự soạn. */
+(function () {
+  'use strict';
+  var G = window.GRAMMAR;
+  var L = 'ABCD';
+  var ID = 9; // id nội bộ (6, 7, 8 đã dùng cho bài bổ trợ); trên lộ trình hiện là "Mốc 6"
+
+  // Câu hỏi phân loại: câu đơn hay cụm danh từ
+  function kind(phrase, loai, why) {
+    return {
+      q: '<b>' + phrase + '</b> là…',
+      opts: ['Câu đơn', 'Cụm danh từ'],
+      a: loai === 'cau' ? 'Câu đơn' : 'Cụm danh từ',
+      why: why, lesson: ID, fixed: true
+    };
+  }
+  // Câu hỏi điền chỗ trống 4 phương án (đáp án viết ở vị trí ans, khi làm bài sẽ được xáo)
+  function fill(q, opts, ans, why) {
+    return { q: q, opts: opts, a: opts[L.indexOf(ans)], also: [], why: why, lesson: ID, fixed: false };
+  }
+
+  var NOV = 'Không có V chính → cụm danh từ.';
+  var LIEN = ' → sau chỗ trống có V chính → <b>liên từ</b>.';
+  var GIOI = ' → sau chỗ trống là cụm danh từ, không có V chính → <b>giới từ</b>.';
+
+  var LESSON = {
+    id: ID,
+    icon: '🧱',
+    title: 'Liên từ (1): Câu đơn hay cụm danh từ?',
+    short: 'Câu đơn có V chính, cụm danh từ thì không',
+    date: 'Vở ghi: Liên từ, phần 1',
+    sections: [
+      {
+        title: 'Ý tưởng chính: hai “khối” xây nên câu',
+        html:
+          '<p>Bài liên từ bắt đầu bằng việc nhận ra hai loại “khối” này. Liên từ và giới từ đi với hai khối khác nhau, nên nhận nhầm khối là chọn sai đáp án.</p>' +
+          '<div class="duo">' +
+          '<div class="box sky"><h4>Câu đơn (mệnh đề)</h4><p><b>Có V chính</b>, chia theo kiểu chủ động hoặc bị động.</p>' +
+          '<p class="formula">S + V chính (+ O)</p>' +
+          '<p class="ex">The price <b>rose</b> sharply.<br>The report <b>was submitted</b> yesterday.</p></div>' +
+          '<div class="box mint"><h4>Cụm danh từ</h4><p>Cả cụm đóng vai <b>1 danh từ</b>, gồm nhiều từ, và <b>không được chứa V chính</b>.</p>' +
+          '<p class="formula">… + danh từ chính</p>' +
+          '<p class="ex">the sharp <b>rise</b> in price<br>the recently submitted <b>report</b></p></div>' +
+          '</div>' +
+          '<p class="tip">💡 Hai ví dụ cùng nghĩa nhưng khác hình thức: bên trái có động từ được chia (<i>rose, was submitted</i>), bên phải chỉ có danh từ và các từ bổ nghĩa cho nó.</p>'
+      },
+      {
+        title: 'Hình thái của cụm danh từ',
+        html:
+          '<p>Cụm danh từ có 3 phần. <b>Danh từ chính luôn đứng cuối</b>, các từ khác đứng trước để bổ nghĩa cho nó.</p>' +
+          '<table><tr><th>Đứng trước</th><th>Ở giữa</th><th>Đứng sau (danh từ chính)</th></tr>' +
+          '<tr><td>a / an / the</td><td>adj</td><td>N số ít</td></tr>' +
+          '<tr><td>Tính từ sở hữu: my, your, his, her, its, our, their</td><td>adj + adj (vẫn là tính từ)</td><td>N số nhiều</td></tr>' +
+          '<tr><td>Số đếm / số thứ tự: two, three… / first, second…</td><td>adv + adj</td><td></td></tr>' +
+          '<tr><td>Lượng từ: some, many, all, several, each…</td><td>V-ing · V3 (P2)</td><td></td></tr>' +
+          '<tr><td>this / that / these / those</td><td>adv + V-ing · adv + V3</td><td></td></tr></table>' +
+          '<p>Ví dụ ghép đủ các phần:</p>' +
+          '<table><tr><th>Cụm danh từ</th><th>Phân tích</th></tr>' +
+          '<tr><td><i>a very important decision</i></td><td>a + <b>adv + adj</b> + N số ít</td></tr>' +
+          '<tr><td><i>our three experienced engineers</i></td><td>TTSH + số đếm + <b>V3</b> + N số nhiều</td></tr>' +
+          '<tr><td><i>this rapidly growing market</i></td><td>this + <b>adv + V-ing</b> + N số ít</td></tr>' +
+          '<tr><td><i>the first carefully designed product</i></td><td>the + số thứ tự + <b>adv + V3</b> + N số ít</td></tr>' +
+          '<tr><td><i>several large modern offices</i></td><td>lượng từ + <b>adj + adj</b> + N số nhiều</td></tr></table>' +
+          '<p class="tip">💡 V-ing và V3 trong cụm danh từ là <b>V phụ</b> đóng vai tính từ, không phải V chính. Chọn V-ing hay V3 thì dùng quy tắc Mốc 2: danh từ <b>tự làm</b> → V-ing, <b>bị làm</b> → V3.</p>' +
+          '<p class="tip">💡 Trong cụm danh từ: đứng trước <b>danh từ</b> là <b>tính từ</b>, đứng trước <b>tính từ / V-ing / V3</b> là <b>trạng từ</b> (-ly). Ví dụ: <i>a <b>careful</b> plan</i>, <i>a <b>carefully</b> planned event</i>.</p>'
+      },
+      {
+        title: 'Cách phân biệt trong 3 giây',
+        html:
+          '<ol class="steps">' +
+          '<li>Tìm <b>động từ được chia</b>: có thì, đi với chủ ngữ (<i>rises, rose, is rising, was approved, will open, has finished…</i>).</li>' +
+          '<li>Có → <b>câu đơn</b>.</li>' +
+          '<li>Không có (chỉ có danh từ, tính từ, V-ing hoặc V3 đứng trước danh từ) → <b>cụm danh từ</b>.</li></ol>' +
+          '<table><tr><th>Ví dụ</th><th>Loại</th><th>Vì sao</th></tr>' +
+          '<tr><td>the delivered products</td><td>Cụm N</td><td><i>delivered</i> đứng trước danh từ → V3 làm tính từ</td></tr>' +
+          '<tr><td>The products were delivered.</td><td>Câu đơn</td><td>Có V chính <i>were delivered</i> (bị động)</td></tr>' +
+          '<tr><td>a rise in sales</td><td>Cụm N</td><td>Sau <i>a</i> nên <i>rise</i> là danh từ</td></tr>' +
+          '<tr><td>Sales rise every spring.</td><td>Câu đơn</td><td><i>rise</i> là V chính, chủ ngữ là <i>Sales</i></td></tr>' +
+          '<tr><td>the newly opened branch</td><td>Cụm N</td><td>the + adv + V3 + N</td></tr>' +
+          '<tr><td>The branch opened last month.</td><td>Câu đơn</td><td>Có V chính <i>opened</i></td></tr>' +
+          '<tr><td>the heavy traffic on the highway</td><td>Cụm N</td><td><i>on the highway</i> chỉ bổ nghĩa thêm, cả cụm vẫn không có V chính</td></tr></table>' +
+          '<p class="tip">⚠️ Bẫy hay gặp: từ vừa là danh từ vừa là động từ (<i>rise, increase, change, delay, report, plan</i>). Có <i>a / the / my…</i> hoặc tính từ đứng trước thì đó là danh từ.</p>'
+      },
+      {
+        title: 'Áp dụng: liên từ + câu đơn, giới từ + cụm danh từ',
+        html:
+          '<p>Vở mới ghi phần 1. Đây là chỗ kiến thức trên được dùng trong TOEIC Part 5 (dạng rất hay ra), mình viết trước để bạn thấy vì sao phải phân biệt:</p>' +
+          '<div class="duo">' +
+          '<div class="box sky"><h4>Liên từ + CÂU ĐƠN</h4><p>because · although / even though · while · when · if · unless</p><p class="ex"><b>Although</b> it rained heavily, the event continued.</p></div>' +
+          '<div class="box mint"><h4>Giới từ + CỤM DANH TỪ</h4><p>because of / due to · despite / in spite of · during</p><p class="ex"><b>Despite</b> the heavy rain, the event continued.</p></div>' +
+          '</div>' +
+          '<table><tr><th>Nghĩa</th><th>+ câu đơn (liên từ)</th><th>+ cụm N (giới từ)</th></tr>' +
+          '<tr><td>Vì</td><td>because</td><td>because of, due to, owing to</td></tr>' +
+          '<tr><td>Mặc dù</td><td>although, even though, though</td><td>despite, in spite of</td></tr>' +
+          '<tr><td>Trong khi / trong suốt</td><td>while</td><td>during</td></tr>' +
+          '<tr><td>Trước / sau / cho đến khi</td><td colspan="2">before, after, until: dùng được cả hai</td></tr></table>' +
+          '<p class="tip">💡 Cách làm: nhìn phần <b>sau chỗ trống</b> (tới dấu phẩy hoặc hết câu). Có V chính → chọn liên từ. Không có V chính → chọn giới từ.</p>'
+      },
+      {
+        title: 'Ghi chú về vở của bạn',
+        html:
+          '<p>Cuối trang vở có đáp án bài “Phân biệt câu đơn và cụm danh từ” (30 câu): <b>câu đơn</b> là câu 5, 7, 9, 10, 12, 16, 18, 24, 27; <b>21 câu còn lại là cụm danh từ</b>. Câu 1 và câu 21 lúc đầu ghi vào dòng câu đơn rồi gạch đi, chuyển sang cụm danh từ.</p>' +
+          '<p>App chưa có đề 30 câu đó. Bạn chụp hoặc gửi file đề, mình sẽ đưa vào app như các đề khác.</p>'
+      }
+    ],
+    questions: [
+      kind('the recently renovated conference room', 'cum', 'the + adv + V3 + N. ' + NOV),
+      kind('The conference room was renovated recently.', 'cau', 'Có V chính <i>was renovated</i> (bị động) → câu đơn.'),
+      kind('our five most loyal customers', 'cum', 'TTSH + số đếm + adv + adj + N số nhiều. ' + NOV),
+      kind('Our customers remain loyal.', 'cau', 'Có V chính <i>remain</i> → câu đơn.'),
+      kind('a significant increase in demand', 'cum', 'Sau <i>a</i> + tính từ nên <i>increase</i> là danh từ. ' + NOV),
+      kind('Demand increased significantly.', 'cau', '<i>increased</i> là V chính của chủ ngữ <i>Demand</i> → câu đơn.'),
+      kind('the rapidly changing market', 'cum', 'the + adv + V-ing + N. ' + NOV),
+      kind('The market is changing rapidly.', 'cau', 'Có V chính <i>is changing</i> → câu đơn.'),
+      kind('several newly hired assistants', 'cum', 'Lượng từ + adv + V3 + N số nhiều. ' + NOV),
+      kind('The manager hired several assistants.', 'cau', 'Có V chính <i>hired</i> → câu đơn.'),
+      kind('the delay in the shipment', 'cum', 'Sau <i>the</i> nên <i>delay</i> là danh từ. ' + NOV),
+      kind('The shipment was delayed.', 'cau', 'Có V chính <i>was delayed</i> (bị động) → câu đơn.'),
+      kind('this highly anticipated event', 'cum', 'this + adv + V3 + N. ' + NOV),
+      kind('The event was highly anticipated.', 'cau', 'Có V chính <i>was anticipated</i> → câu đơn.'),
+      kind('their first official meeting', 'cum', 'TTSH + số thứ tự + adj + N. ' + NOV),
+      kind('They met officially for the first time.', 'cau', 'Có V chính <i>met</i> → câu đơn.'),
+      kind('the heavy traffic on the highway', 'cum', 'Phần <i>on the highway</i> chỉ bổ nghĩa thêm cho <i>traffic</i>. ' + NOV),
+      kind('Traffic on the highway was heavy.', 'cau', 'Có V chính <i>was</i> → câu đơn.'),
+
+      fill('We need a ___ designed website.', ['carefully', 'careful', 'care', 'caring'], 'A', 'Trong cụm danh từ, đứng trước V3 <i>designed</i> là <b>trạng từ</b> → <b>carefully</b>.'),
+      fill('The company reported a ___ increase in profits.', ['sharp', 'sharply', 'sharpen', 'sharpness'], 'A', 'Sau <i>a</i> nên <i>increase</i> là danh từ. Đứng trước danh từ là <b>tính từ</b> → <b>sharp</b>.'),
+      fill('Profits increased ___ last year.', ['sharply', 'sharp', 'sharpen', 'sharpness'], 'A', 'Đây là câu đơn, <i>increased</i> là V chính. Bổ nghĩa cho động từ cần <b>trạng từ</b> → <b>sharply</b>.'),
+      fill('All ___ forms must be returned to the front desk.', ['signed', 'signing', 'sign', 'signs'], 'A', 'Cụm danh từ: All + V3 + N. Đơn <b>được</b> ký → <b>signed</b> (quy tắc Mốc 2).'),
+      fill('This ___ growing company employs 500 people.', ['rapidly', 'rapid', 'rapidity', 'rapids'], 'A', 'Cụm danh từ: this + adv + V-ing + N. Đứng trước V-ing là <b>trạng từ</b> → <b>rapidly</b>.'),
+      fill('The ___ report must be checked by Mr. Lee.', ['revised', 'revising', 'revise', 'revises'], 'A', 'Cụm danh từ: the + V3 + N. Báo cáo <b>được</b> sửa → <b>revised</b>.'),
+      fill('___ the heavy rain, the outdoor concert continued.', ['Despite', 'Although', 'Because', 'While'], 'A', '<i>the heavy rain</i>' + GIOI + ' Nghĩa “mặc dù” → <b>Despite</b>.'),
+      fill('___ it rained heavily, the outdoor concert continued.', ['Although', 'Despite', 'In spite of', 'Because of'], 'A', '<i>it rained heavily</i> có V chính <i>rained</i>' + LIEN + ' Nghĩa “mặc dù” → <b>Although</b>.'),
+      fill('The flight was cancelled ___ the storm.', ['because of', 'because', 'although', 'while'], 'A', '<i>the storm</i>' + GIOI + ' Nghĩa “vì” → <b>because of</b>.'),
+      fill('The flight was cancelled ___ a storm was approaching.', ['because', 'because of', 'due to', 'despite'], 'A', '<i>a storm was approaching</i> có V chính <i>was approaching</i>' + LIEN + ' Nghĩa “vì” → <b>because</b>.'),
+      fill('Please do not use your phone ___ the presentation.', ['during', 'while', 'although', 'because'], 'A', '<i>the presentation</i>' + GIOI + ' Nghĩa “trong suốt” → <b>during</b>.'),
+      fill('Please do not use your phone ___ the manager is speaking.', ['while', 'during', 'despite', 'because of'], 'A', '<i>the manager is speaking</i> có V chính <i>is speaking</i>' + LIEN + ' Nghĩa “trong khi” → <b>while</b>.')
+    ]
+  };
+
+  /* ---------- Đề luyện Mốc 6: 30 câu dạng TOEIC Part 5 ---------- */
+  var n = 0;
+  function M6(q, opts, ans, why) {
+    n++;
+    return { src: 'Đề luyện Mốc 6 · câu ' + n, set: 'm6', n: n, lesson: ID, q: q, opts: opts, a: opts[L.indexOf(ans)], also: [], why: why, fixed: false };
+  }
+  var TRUOC_N = 'Đứng trước danh từ cần <b>tính từ</b>';
+  var TRUOC_ADJ = 'Trong cụm danh từ, đứng trước tính từ / V-ing / V3 cần <b>trạng từ</b>';
+
+  var DE6 = [
+    M6('The ___ renovated lobby will reopen to guests next Monday.', ['newly', 'new', 'newness', 'renew'], 'A', 'Cụm danh từ: the + adv + V3 + N. ' + TRUOC_ADJ + ' → <b>newly</b>.'),
+    M6('Ms. Ortiz gave a ___ presentation on the new budget.', ['detailed', 'detail', 'detailing', 'details'], 'A', TRUOC_N + ' <i>presentation</i>. Bài thuyết trình <b>được</b> làm chi tiết → <b>detailed</b>.'),
+    M6('___ the sudden increase in costs, the project stayed within budget.', ['Despite', 'Although', 'Even though', 'Because'], 'A', '<i>the sudden increase in costs</i>' + GIOI + ' Nghĩa “mặc dù” → <b>Despite</b>.'),
+    M6('___ costs increased suddenly, the project stayed within budget.', ['Although', 'Despite', 'In spite of', 'Due to'], 'A', '<i>costs increased suddenly</i> có V chính <i>increased</i>' + LIEN + ' Nghĩa “mặc dù” → <b>Although</b>.'),
+    M6('The store will be closed ___ the national holiday.', ['during', 'while', 'although', 'unless'], 'A', '<i>the national holiday</i>' + GIOI + ' Nghĩa “trong suốt” → <b>during</b>.'),
+    M6('Several ___ qualified candidates applied for the position.', ['highly', 'high', 'height', 'higher'], 'A', 'Cụm danh từ: lượng từ + adv + V3 + N. ' + TRUOC_ADJ + ' → <b>highly</b>.'),
+    M6('The meeting was postponed ___ the director was ill.', ['because', 'because of', 'due to', 'owing to'], 'A', '<i>the director was ill</i> có V chính <i>was</i>' + LIEN + ' Các đáp án còn lại đều là giới từ → <b>because</b>.'),
+    M6('The meeting was postponed ___ the director\'s illness.', ['because of', 'because', 'since', 'as'], 'A', '<i>the director\'s illness</i>' + GIOI + ' <i>because, since, as</i> đều là liên từ → <b>because of</b>.'),
+    M6('Our ___ customer service team is available 24 hours a day.', ['experienced', 'experience', 'experiencing', 'experiences'], 'A', TRUOC_N + ': đội ngũ <b>có kinh nghiệm</b> → <b>experienced</b>.'),
+    M6('Visitors must wear safety helmets ___ they are in the factory.', ['while', 'during', 'despite', 'because of'], 'A', '<i>they are in the factory</i> có V chính <i>are</i>' + LIEN + ' Nghĩa “trong khi” → <b>while</b>.'),
+    M6('The CEO announced a ___ change in the company\'s strategy.', ['significant', 'significantly', 'signify', 'significance'], 'A', 'Sau <i>a</i> nên <i>change</i> là danh từ. ' + TRUOC_N + ' → <b>significant</b>.'),
+    M6('The company\'s strategy changed ___ after the merger.', ['significantly', 'significant', 'signify', 'significance'], 'A', 'Câu đơn, <i>changed</i> là V chính. Bổ nghĩa cho động từ cần <b>trạng từ</b> → <b>significantly</b>.'),
+    M6('___ its small size, the new office is very comfortable.', ['Despite', 'Although', 'Even though', 'Because'], 'A', '<i>its small size</i> (TTSH + adj + N)' + GIOI + ' Nghĩa “mặc dù” → <b>Despite</b>.'),
+    M6('The ___ growing demand for electric cars has surprised analysts.', ['rapidly', 'rapid', 'rapidity', 'more rapid'], 'A', 'Cụm danh từ: the + adv + V-ing + N. ' + TRUOC_ADJ + ' → <b>rapidly</b>.'),
+    M6('Flights were delayed ___ heavy fog at the airport.', ['due to', 'because', 'although', 'while'], 'A', '<i>heavy fog at the airport</i>' + GIOI + ' Nghĩa “vì” → <b>due to</b>.'),
+    M6('All ___ documents should be sent to the legal department.', ['signed', 'signing', 'sign', 'signature'], 'A', 'Cụm danh từ: All + V3 + N. Tài liệu <b>được</b> ký → <b>signed</b>.'),
+    M6('Mr. Kim was hired ___ he had little experience in sales.', ['even though', 'despite', 'in spite of', 'because of'], 'A', '<i>he had little experience</i> có V chính <i>had</i>' + LIEN + ' Nghĩa “mặc dù” → <b>even though</b>.'),
+    M6('Mr. Kim was hired ___ his lack of experience in sales.', ['in spite of', 'even though', 'although', 'because'], 'A', '<i>his lack of experience</i>' + GIOI + ' Nghĩa “mặc dù” → <b>in spite of</b>.'),
+    M6('The ___ results of the survey will be published next week.', ['final', 'finally', 'finalize', 'finality'], 'A', TRUOC_N + ' <i>results</i> → <b>final</b>.'),
+    M6('This ___ priced laptop is popular with students.', ['reasonably', 'reasonable', 'reason', 'reasoning'], 'A', 'Cụm danh từ: this + adv + V3 + N. ' + TRUOC_ADJ + ' → <b>reasonably</b>.'),
+    M6('The marketing team worked late ___ the deadline was approaching.', ['because', 'because of', 'due to', 'despite'], 'A', '<i>the deadline was approaching</i> có V chính <i>was approaching</i>' + LIEN + ' Nghĩa “vì” → <b>because</b>.'),
+    M6('Employees can work from home ___ the renovation of the office.', ['during', 'while', 'when', 'although'], 'A', '<i>the renovation of the office</i>' + GIOI + ' Nghĩa “trong suốt” → <b>during</b>.'),
+    M6('We received ___ complaints about the new software.', ['several', 'much', 'a little', 'every'], 'A', 'Lượng từ đứng đầu cụm danh từ. <i>complaints</i> là số nhiều đếm được → <b>several</b>. <i>much, a little</i> đi với danh từ không đếm được, <i>every</i> đi với số ít.'),
+    M6('Please read ___ instructions carefully before using the machine.', ['these', 'this', 'that', 'a'], 'A', '<i>instructions</i> là số nhiều → <b>these</b>. <i>this, that, a</i> đi với danh từ số ít.'),
+    M6('The ___ edition of the magazine will be released in May.', ['second', 'two', 'twice', 'secondly'], 'A', 'Đứng đầu cụm danh từ với nghĩa “ấn bản thứ hai” cần <b>số thứ tự</b> → <b>second</b>.'),
+    M6('___ the bad weather, the delivery arrived on time.', ['In spite of', 'Although', 'Though', 'Because'], 'A', '<i>the bad weather</i>' + GIOI + ' Nghĩa “mặc dù” → <b>In spite of</b>.'),
+    M6('The new branch opened ___ the company expanded into Asia.', ['after', 'during', 'despite', 'due to'], 'A', '<i>the company expanded</i> có V chính <i>expanded</i>' + LIEN + ' <i>after</i> dùng được với câu đơn; 3 đáp án còn lại chỉ đi với cụm danh từ → <b>after</b>.'),
+    M6('The branch manager sent a ___ worded letter to the supplier.', ['strongly', 'strong', 'strength', 'strengthen'], 'A', 'Cụm danh từ: a + adv + V3 + N. ' + TRUOC_ADJ + ' → <b>strongly</b> (lá thư lời lẽ gay gắt).'),
+    M6('Online sales rose by 20% ___ the holiday season.', ['during', 'while', 'although', 'because'], 'A', '<i>the holiday season</i>' + GIOI + ' Nghĩa “trong suốt” → <b>during</b>.'),
+    M6('The restaurant is always busy ___ its prices are quite high.', ['although', 'despite', 'in spite of', 'because of'], 'A', '<i>its prices are quite high</i> có V chính <i>are</i>' + LIEN + ' Nghĩa “mặc dù” → <b>although</b>.')
+  ];
+
+  var GUIDE6 =
+    '<p>Đề này kiểm tra <b>Mốc 6</b>: nhận ra câu đơn và cụm danh từ, rồi dùng nó để chọn từ. Có 2 dạng câu:</p>' +
+    '<ol class="steps">' +
+    '<li><b>Chỗ trống nằm trong cụm danh từ:</b> nhìn từ đứng ngay sau. Sau là danh từ → <b>tính từ</b> (a <b>detailed</b> presentation). Sau là tính từ / V-ing / V3 → <b>trạng từ</b> -ly (the <b>newly</b> renovated lobby). Chỗ trống đứng đầu cụm (a / the, TTSH, số đếm / số thứ tự, lượng từ, this / these) → chọn theo danh từ chính số ít hay số nhiều.</li>' +
+    '<li><b>Chỗ trống đứng đầu một vế (liên từ hay giới từ):</b> nhìn phần sau chỗ trống tới dấu phẩy hoặc hết câu. Có V chính → <b>liên từ</b> (because, although, even though, while). Không có V chính, chỉ là cụm danh từ → <b>giới từ</b> (because of, due to, despite, in spite of, during).</li>' +
+    '<li><b>Soát nghĩa:</b> vì (because / because of), mặc dù (although / despite), trong khi (while / during).</li>' +
+    '<li>Câu đã có V chính mà chỗ trống bổ nghĩa cho động từ → <b>trạng từ</b>: Profits rose <b>sharply</b>.</li>' +
+    '</ol>';
+
+  G.LESSONS.push(LESSON);
+  DE6.forEach(function (q) { LESSON.questions.push(q); });
+
+  // Đặt đề luyện Mốc 6 ngay sau đề luyện Mốc 2
+  var SET6 = { id: 'm6', icon: '🧱', title: 'Đề luyện Mốc 6: Câu đơn hay cụm danh từ', short: 'Dạng câu TOEIC Part 5', questions: DE6, guide: GUIDE6 };
+  var at = 0;
+  for (var i = 0; i < G.SETS.length; i++) if (G.SETS[i].id === 'm2') at = i + 1;
+  G.SETS.splice(at, 0, SET6);
+})();
