@@ -139,8 +139,9 @@
       {
         title: 'Ghi chú về vở của bạn',
         html:
-          '<p>Cuối trang vở có đáp án bài “Phân biệt câu đơn và cụm danh từ” (30 câu): <b>câu đơn</b> là câu 5, 7, 9, 10, 12, 16, 18, 24, 27; <b>21 câu còn lại là cụm danh từ</b>. Câu 1 và câu 21 lúc đầu ghi vào dòng câu đơn rồi gạch đi, chuyển sang cụm danh từ.</p>' +
-          '<p>App chưa có đề 30 câu đó. Bạn chụp hoặc gửi file đề, mình sẽ đưa vào app như các đề khác.</p>' +
+          '<p>Cuối trang vở có đáp án bài “Phân biệt câu đơn và cụm danh từ” cho câu 1–30: <b>câu đơn</b> là 5, 7, 9, 10, 12, 16, 18, 24, 27; còn lại là cụm danh từ. Câu 1 và câu 21 lúc đầu ghi vào dòng câu đơn rồi gạch đi.</p>' +
+          '<p>Đề đầy đủ (60 câu) đã có trong app: mục <b>Làm nguyên đề → “Bài tập trên lớp: Câu đơn hay cụm danh từ”</b>, kèm lời giải từng câu.</p>' +
+          '<p class="tip">⚠️ Khi đối chiếu với đề, đáp án trong vở <b>lệch 4 câu</b>: <i>2. The cat is sleeping on the sofa</i>, <i>13. The coffee smells delicious</i>, <i>21. The sun rises in the east</i> đều có V chính nên là <b>câu đơn</b> (vở ghi cụm danh từ); <i>10. His frustrated staff</i> không có V chính nên là <b>cụm danh từ</b> (vở ghi câu đơn). Có thể lúc chép bị lệch số câu; bạn nên hỏi lại cô.</p>' +
           '<p><b>Mình đã kiểm tra trang vở:</b> các ý cô ghi đều đúng nhưng còn vắn tắt. Các mục có dấu ➕ là phần mình thêm: các dạng câu đơn (không phải lúc nào cũng có O), danh từ ghép, phần bổ nghĩa đứng sau danh từ, lượng từ, và các bẫy liên từ / giới từ.</p>'
       }
     ],
@@ -240,6 +241,90 @@
     '<li>Câu đã có V chính mà chỗ trống bổ nghĩa cho động từ → <b>trạng từ</b>: Profits rose <b>sharply</b>.</li>' +
     '</ol>';
 
+
+  /* ---------- Bài tập trên lớp: phân loại 60 câu (ảnh user gửi 06/12/2026) ----------
+     Đáp án do Claude giải; đã đối chiếu với đáp án câu 1–30 trong vở (lệch ở câu 2, 10, 13, 21). */
+  var C = 'cau', N = 'cum';
+  var PL = [
+    [1, 'A breathtaking view', N, 'a + adj + N. Không có V chính.'],
+    [2, 'The cat is sleeping on the sofa', C, 'Có V chính <i>is sleeping</i> (chủ ngữ <i>The cat</i>). ⚠️ Vở ghi câu này là cụm danh từ, nhưng <i>is sleeping</i> là động từ được chia nên đây là câu đơn.'],
+    [3, 'Potential risks', N, 'adj + N số nhiều. Không có V chính.'],
+    [4, 'The rising sun', N, '<i>rising</i> đứng trước danh từ là V-ing làm tính từ (V phụ), không phải V chính.'],
+    [5, 'He works as a software engineer', C, 'Có V chính <i>works</i>.'],
+    [6, 'High-quality products', N, 'Tính từ ghép <i>high-quality</i> + N số nhiều. Không có V chính.'],
+    [7, 'Practice makes perfect', C, '<i>Practice</i> là danh từ làm chủ ngữ, <i>makes</i> là V chính (có -s vì chủ ngữ số ít).'],
+    [8, 'A significant increase', N, 'Sau <i>a</i> + tính từ nên <i>increase</i> là danh từ. Không có V chính.'],
+    [9, 'She speaks English fluently', C, 'Có V chính <i>speaks</i>.'],
+    [10, 'His frustrated staff', N, 'TTSH + V3 làm tính từ + N. Không có V chính. ⚠️ Vở ghi câu này là câu đơn, nhưng <i>frustrated</i> đứng trước danh từ <i>staff</i> nên chỉ là tính từ.'],
+    [11, 'Environmental protection', N, 'adj + N. Không có V chính.'],
+    [12, 'Water boils at 100 degrees Celsius', C, 'Có V chính <i>boils</i>.'],
+    [13, 'The coffee smells delicious', C, 'Có V chính <i>smells</i> (động từ nối, đi với tính từ <i>delicious</i>, giống <i>is delicious</i>). ⚠️ Vở ghi câu này là cụm danh từ.'],
+    [14, 'An exciting match', N, 'an + V-ing làm tính từ + N. Không có V chính.'],
+    [15, 'Social media platforms', N, 'adj + danh từ ghép (<i>media platforms</i>). Không có V chính.'],
+    [16, 'Learning a new language takes time', C, '<i>Learning a new language</i> là chủ ngữ (V-ing làm danh từ), <i>takes</i> là V chính.'],
+    [17, 'A long-term relationship', N, 'a + tính từ ghép + N. Không có V chính.'],
+    [18, 'They visited the museum yesterday', C, 'Có V chính <i>visited</i>.'],
+    [19, 'Renewable energy sources', N, 'adj + danh từ ghép (<i>energy sources</i>). Không có V chính.'],
+    [20, 'A broken vase', N, 'a + V3 làm tính từ + N (bình <b>bị</b> vỡ). Không có V chính.'],
+    [21, 'The sun rises in the east.', C, 'Có V chính <i>rises</i>, câu còn có dấu chấm cuối. ⚠️ Vở lúc đầu ghi câu đơn rồi gạch đi chuyển sang cụm danh từ; đáp án đúng là câu đơn.'],
+    [22, 'Effective communication skills', N, 'adj + danh từ ghép (<i>communication skills</i>). Không có V chính.'],
+    [23, 'Modern infrastructure', N, 'adj + N. Không có V chính.'],
+    [24, 'The city is very crowded at night', C, 'Có V chính <i>is</i>; <i>crowded</i> ở đây là tính từ sau <i>be</i>.'],
+    [25, 'Academic performance', N, 'adj + N. Không có V chính.'],
+    [26, 'A professional environment', N, 'a + adj + N. Không có V chính.'],
+    [27, 'I finished my homework early', C, 'Có V chính <i>finished</i>.'],
+    [28, 'Detailed information', N, 'V3 làm tính từ + N không đếm được. Không có V chính.'],
+    [29, 'modern technology', N, 'adj + N. Không có V chính.'],
+    [30, 'Healthy lifestyle', N, 'adj + N. Không có V chính.'],
+    [31, 'Music helps me relax', C, 'Có V chính <i>helps</i>; <i>relax</i> chỉ là V nguyên sau <i>help + O</i>.'],
+    [32, 'A simplified lesson', N, 'a + V3 làm tính từ + N (bài học <b>được</b> đơn giản hóa).'],
+    [33, 'The excited students', N, 'the + V3 làm tính từ + N (học sinh <b>cảm thấy</b> hào hứng).'],
+    [34, 'Financial stability', N, 'adj + N. Không có V chính.'],
+    [35, 'Plants need water and sunlight', C, 'Có V chính <i>need</i>.'],
+    [36, 'The ultimate goal', N, 'the + adj + N. Không có V chính.'],
+    [37, 'A boring movie', N, 'a + V-ing làm tính từ + N (phim <b>gây</b> chán).'],
+    [38, 'Personal development', N, 'adj + N. Không có V chính.'],
+    [39, 'Health is more important than wealth', C, 'Có V chính <i>is</i>.'],
+    [40, 'Customer satisfaction', N, 'Danh từ ghép N + N. Không có V chính.'],
+    [41, 'We are working on a new project', C, 'Có V chính <i>are working</i>.'],
+    [42, 'A wide range of choice', N, 'a + adj + N, phía sau có cụm giới từ <i>of choice</i> bổ nghĩa. Không có V chính.'],
+    [43, 'An innovative idea', N, 'an + adj + N. Không có V chính.'],
+    [44, 'He enjoys reading books', C, 'Có V chính <i>enjoys</i>; <i>reading books</i> là tân ngữ.'],
+    [45, 'Cultural diversity', N, 'adj + N. Không có V chính.'],
+    [46, 'Exercise improves your physical health', C, '<i>Exercise</i> là danh từ làm chủ ngữ, <i>improves</i> là V chính.'],
+    [47, 'The weather is very pleasant today', C, 'Có V chính <i>is</i>.'],
+    [48, 'Daily routine', N, 'adj + N. Không có V chính.'],
+    [49, 'My brother plays the guitar well', C, 'Có V chính <i>plays</i>.'],
+    [50, 'The closed door', N, 'the + V3 làm tính từ + N (cửa <b>bị</b> đóng).'],
+    [51, 'They went to the beach last weekend', C, 'Có V chính <i>went</i>.'],
+    [52, 'Time management', N, 'Danh từ ghép N + N. Không có V chính.'],
+    [53, 'A strategic plan', N, 'Sau <i>a</i> + tính từ nên <i>plan</i> là danh từ. Không có V chính.'],
+    [54, 'Birds fly south for the winter', C, 'Có V chính <i>fly</i>.'],
+    [55, 'Technology changes our lives', C, '<i>changes</i> ở đây là V chính (chủ ngữ <i>Technology</i>, tân ngữ <i>our lives</i>), không phải danh từ số nhiều.'],
+    [56, 'The movie starts at 8 PM', C, 'Có V chính <i>starts</i>.'],
+    [57, 'I need some help with this task', C, 'Có V chính <i>need</i>.'],
+    [58, 'She bought a new dress', C, 'Có V chính <i>bought</i>.'],
+    [59, 'My developing country', N, 'TTSH + V-ing làm tính từ + N (đất nước <b>đang</b> phát triển).'],
+    [60, 'A revised document', N, 'a + V3 làm tính từ + N (tài liệu <b>được</b> sửa).']
+  ];
+  var PHANLOAI = PL.map(function (r) {
+    return {
+      src: 'Bài phân loại · câu ' + r[0], set: 'phanloai', n: r[0], lesson: ID,
+      q: '<b>' + r[1] + '</b> là…', opts: ['Câu đơn', 'Cụm danh từ'],
+      a: r[2] === C ? 'Câu đơn' : 'Cụm danh từ', also: [], why: r[3], fixed: true
+    };
+  });
+  var GUIDE_PL =
+    '<p>Bài tập trên lớp: phân loại 60 cụm từ / câu. Mỗi câu chỉ cần trả lời một câu hỏi:</p>' +
+    '<ol class="steps">' +
+    '<li><b>Có động từ được chia không?</b> (có thì, đi với chủ ngữ: <i>is sleeping, works, makes, finished, smells…</i>) Có → <b>câu đơn</b>.</li>' +
+    '<li><b>Không có</b>, chỉ có danh từ và các từ đứng trước bổ nghĩa (a / the / my, tính từ, V-ing, V3) → <b>cụm danh từ</b>.</li>' +
+    '<li><b>Bẫy 1:</b> V-ing / V3 đứng <b>trước danh từ</b> chỉ là tính từ: <i>the rising sun, a broken vase, his frustrated staff</i> → cụm danh từ.</li>' +
+    '<li><b>Bẫy 2:</b> từ vừa là danh từ vừa là động từ. <i>Technology <b>changes</b> our lives</i>: sau chủ ngữ, có tân ngữ → V chính. <i>Practice <b>makes</b> perfect</i>: <i>Practice</i> là chủ ngữ.</li>' +
+    '<li><b>Bẫy 3:</b> động từ nối <i>smell, look, seem, become</i> + tính từ vẫn là V chính: <i>The coffee <b>smells</b> delicious</i> → câu đơn.</li>' +
+    '</ol>' +
+    '<p class="tip">⚠️ Đáp án câu 1–30 trong vở lệch với đáp án ở đây ở 4 câu: <b>2, 13, 21</b> là câu đơn (vở ghi cụm danh từ), <b>10</b> là cụm danh từ (vở ghi câu đơn). Xem giải thích ở từng câu; bạn nên hỏi lại cô cho chắc.</p>';
+
   G.LESSONS.push(LESSON);
   DE6.forEach(function (q) { LESSON.questions.push(q); });
 
@@ -247,5 +332,8 @@
   var SET6 = { id: 'm6', icon: '🧱', title: 'Đề luyện Mốc 6: Câu đơn hay cụm danh từ', short: 'Dạng câu TOEIC Part 5', questions: DE6, guide: GUIDE6 };
   var at = 0;
   for (var i = 0; i < G.SETS.length; i++) if (G.SETS[i].id === 'm2') at = i + 1;
-  G.SETS.splice(at, 0, SET6);
+  G.SETS.splice(at, 0, SET6, {
+    id: 'phanloai', icon: '🔎', title: 'Bài tập trên lớp: Câu đơn hay cụm danh từ', short: 'Đúng thứ tự như đề gốc',
+    questions: PHANLOAI, guide: GUIDE_PL
+  });
 })();
