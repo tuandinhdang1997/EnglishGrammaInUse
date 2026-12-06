@@ -44,7 +44,15 @@
           '<p class="formula">… + danh từ chính</p>' +
           '<p class="ex">the sharp <b>rise</b> in price<br>the recently submitted <b>report</b></p></div>' +
           '</div>' +
-          '<p class="tip">💡 Hai ví dụ cùng nghĩa nhưng khác hình thức: bên trái có động từ được chia (<i>rose, was submitted</i>), bên phải chỉ có danh từ và các từ bổ nghĩa cho nó.</p>'
+          '<p class="tip">💡 Hai ví dụ cùng nghĩa nhưng khác hình thức: bên trái có động từ được chia (<i>rose, was submitted</i>), bên phải chỉ có danh từ và các từ bổ nghĩa cho nó.</p>' +
+          '<h4>➕ Bổ sung: câu đơn không phải lúc nào cũng có O</h4>' +
+          '<p>Vở ghi <b>S + Vc + O</b>, nhưng tân ngữ chỉ có khi V chính là ngoại động từ ở thể chủ động. Câu đơn có 4 dạng hay gặp:</p>' +
+          '<table><tr><th>Dạng</th><th>Ví dụ</th></tr>' +
+          '<tr><td>S + V (nội động từ, Mốc 1)</td><td>The meeting <b>started</b>.</td></tr>' +
+          '<tr><td>S + V + O (ngoại động từ)</td><td>The manager <b>approved</b> the budget.</td></tr>' +
+          '<tr><td>S + be / become / seem + adj hoặc N</td><td>The price <b>is</b> reasonable.</td></tr>' +
+          '<tr><td>S + be + V3 (bị động, Mốc 3)</td><td>The budget <b>was approved</b>.</td></tr></table>' +
+          '<p class="tip">💡 Mỗi câu đơn chỉ có <b>1 V chính</b>. Muốn có 2 V chính trong một câu thì phải có liên từ hoặc who / which nối hai vế (Mốc 4, Mốc 5).</p>'
       },
       {
         title: 'Hình thái của cụm danh từ',
@@ -65,6 +73,31 @@
           '<tr><td><i>several large modern offices</i></td><td>lượng từ + <b>adj + adj</b> + N số nhiều</td></tr></table>' +
           '<p class="tip">💡 V-ing và V3 trong cụm danh từ là <b>V phụ</b> đóng vai tính từ, không phải V chính. Chọn V-ing hay V3 thì dùng quy tắc Mốc 2: danh từ <b>tự làm</b> → V-ing, <b>bị làm</b> → V3.</p>' +
           '<p class="tip">💡 Trong cụm danh từ: đứng trước <b>danh từ</b> là <b>tính từ</b>, đứng trước <b>tính từ / V-ing / V3</b> là <b>trạng từ</b> (-ly). Ví dụ: <i>a <b>careful</b> plan</i>, <i>a <b>carefully</b> planned event</i>.</p>'
+      },
+      {
+        title: '➕ Bổ sung về cụm danh từ (vở chưa ghi, TOEIC hay hỏi)',
+        html:
+          '<h4>1. Danh từ ghép: N + N</h4>' +
+          '<p>Danh từ đứng trước bổ nghĩa cho danh từ chính, giống một tính từ. Danh từ đứng trước thường ở <b>số ít</b>.</p>' +
+          '<p class="ex">a <b>sales</b> report · the <b>customer service</b> team · a <b>three-day</b> workshop (❌ three-days)</p>' +
+          '<p class="tip">💡 <i>sales</i> (doanh số) và <i>customs</i> (hải quan) là ngoại lệ, luôn có -s.</p>' +
+          '<h4>2. Phần bổ nghĩa đứng sau danh từ chính</h4>' +
+          '<p>Vở chỉ ghi phần đứng trước. Thật ra danh từ còn có thể có phần đứng sau, cả cụm vẫn là cụm danh từ:</p>' +
+          '<table><tr><th>Phần đứng sau</th><th>Ví dụ</th></tr>' +
+          '<tr><td>Cụm giới từ</td><td>the rise <b>in prices</b></td></tr>' +
+          '<tr><td>V-ing / V3 (V phụ, Mốc 4)</td><td>the products <b>delivered yesterday</b> · employees <b>working overtime</b></td></tr>' +
+          '<tr><td>Mệnh đề quan hệ (Mốc 5)</td><td>the report <b>that Mr. Lee submitted</b></td></tr></table>' +
+          '<p class="tip">⚠️ Với mệnh đề quan hệ, <i>submitted</i> là V chính <b>của mệnh đề quan hệ</b>, không phải của cả câu. <i>the report that Mr. Lee submitted</i> vẫn chỉ là một cụm danh từ, chưa thành câu.</p>' +
+          '<h4>3. Lượng từ đi với danh từ nào?</h4>' +
+          '<table><tr><th>Lượng từ</th><th>Đi với</th></tr>' +
+          '<tr><td>each, every, another</td><td>N <b>số ít</b>: each employee</td></tr>' +
+          '<tr><td>many, several, a few, few, both, a number of</td><td>N <b>số nhiều</b> đếm được: several complaints</td></tr>' +
+          '<tr><td>much, a little, little, an amount of</td><td>N <b>không đếm được</b>: much information</td></tr>' +
+          '<tr><td>some, any, all, most, a lot of</td><td>N số nhiều <b>hoặc</b> không đếm được</td></tr></table>' +
+          '<p class="tip">💡 Danh từ hay bẫy vì không đếm được: <i>information, equipment, furniture, advice, luggage</i>. Không thêm -s, không dùng <i>many / several</i>.</p>' +
+          '<h4>4. Hai quy tắc nhỏ</h4>' +
+          '<p>• Danh từ <b>số ít đếm được</b> không đứng một mình, phải có từ đứng trước: ❌ <i>We need manager.</i> → ✅ <i>We need <b>a</b> manager.</i></p>' +
+          '<p>• Không dùng hai từ hạn định cùng lúc: ❌ <i>the my report</i> → ✅ <i>my report</i>. Số thứ tự đứng trước số đếm: <i>the <b>first two</b> days</i>.</p>'
       },
       {
         title: 'Cách phân biệt trong 3 giây',
@@ -96,13 +129,19 @@
           '<tr><td>Mặc dù</td><td>although, even though, though</td><td>despite, in spite of</td></tr>' +
           '<tr><td>Trong khi / trong suốt</td><td>while</td><td>during</td></tr>' +
           '<tr><td>Trước / sau / cho đến khi</td><td colspan="2">before, after, until: dùng được cả hai</td></tr></table>' +
-          '<p class="tip">💡 Cách làm: nhìn phần <b>sau chỗ trống</b> (tới dấu phẩy hoặc hết câu). Có V chính → chọn liên từ. Không có V chính → chọn giới từ.</p>'
+          '<p class="tip">💡 Cách làm: nhìn phần <b>sau chỗ trống</b> (tới dấu phẩy hoặc hết câu). Có V chính → chọn liên từ. Không có V chính → chọn giới từ.</p>' +
+          '<h4>➕ Bổ sung: các bẫy hay gặp</h4>' +
+          '<p>• Giới từ đi được với <b>V-ing</b>, vì V-ing ở đây đóng vai danh từ: <i><b>Despite</b> having little experience, Ms. Park was hired.</i></p>' +
+          '<p>• Muốn dùng <i>despite / because of</i> với một câu thì thêm <b>the fact that</b>: <i>despite <b>the fact that</b> it rained</i>.</p>' +
+          '<p>• ❌ <i>despite of</i>. Chỉ có <b>despite</b> hoặc <b>in spite of</b>.</p>' +
+          '<p>• <i>since</i> và <i>as</i> cũng là liên từ nghĩa “vì”: <i><b>Since</b> the printer is broken, …</i>. Riêng <i>since</i> còn nghĩa “kể từ khi”, đi được với cả câu và cụm danh từ (<i>since 2020</i>).</p>'
       },
       {
         title: 'Ghi chú về vở của bạn',
         html:
           '<p>Cuối trang vở có đáp án bài “Phân biệt câu đơn và cụm danh từ” (30 câu): <b>câu đơn</b> là câu 5, 7, 9, 10, 12, 16, 18, 24, 27; <b>21 câu còn lại là cụm danh từ</b>. Câu 1 và câu 21 lúc đầu ghi vào dòng câu đơn rồi gạch đi, chuyển sang cụm danh từ.</p>' +
-          '<p>App chưa có đề 30 câu đó. Bạn chụp hoặc gửi file đề, mình sẽ đưa vào app như các đề khác.</p>'
+          '<p>App chưa có đề 30 câu đó. Bạn chụp hoặc gửi file đề, mình sẽ đưa vào app như các đề khác.</p>' +
+          '<p><b>Mình đã kiểm tra trang vở:</b> các ý cô ghi đều đúng nhưng còn vắn tắt. Các mục có dấu ➕ là phần mình thêm: các dạng câu đơn (không phải lúc nào cũng có O), danh từ ghép, phần bổ nghĩa đứng sau danh từ, lượng từ, và các bẫy liên từ / giới từ.</p>'
       }
     ],
     questions: [
@@ -136,7 +175,17 @@
       fill('The flight was cancelled ___ the storm.', ['because of', 'because', 'although', 'while'], 'A', '<i>the storm</i>' + GIOI + ' Nghĩa “vì” → <b>because of</b>.'),
       fill('The flight was cancelled ___ a storm was approaching.', ['because', 'because of', 'due to', 'despite'], 'A', '<i>a storm was approaching</i> có V chính <i>was approaching</i>' + LIEN + ' Nghĩa “vì” → <b>because</b>.'),
       fill('Please do not use your phone ___ the presentation.', ['during', 'while', 'although', 'because'], 'A', '<i>the presentation</i>' + GIOI + ' Nghĩa “trong suốt” → <b>during</b>.'),
-      fill('Please do not use your phone ___ the manager is speaking.', ['while', 'during', 'despite', 'because of'], 'A', '<i>the manager is speaking</i> có V chính <i>is speaking</i>' + LIEN + ' Nghĩa “trong khi” → <b>while</b>.')
+      fill('Please do not use your phone ___ the manager is speaking.', ['while', 'during', 'despite', 'because of'], 'A', '<i>the manager is speaking</i> có V chính <i>is speaking</i>' + LIEN + ' Nghĩa “trong khi” → <b>while</b>.'),
+
+      // phần ➕ bổ sung
+      kind('the report that Mr. Lee submitted yesterday', 'cum', 'Danh từ chính là <i>report</i>; <i>that Mr. Lee submitted yesterday</i> là mệnh đề quan hệ bổ nghĩa cho nó. <i>submitted</i> là V chính của mệnh đề quan hệ, không phải của cả câu → vẫn là cụm danh từ.'),
+      kind('the products delivered to the warehouse', 'cum', '<i>delivered</i> đứng sau danh từ là V phụ (V3 rút gọn, Mốc 4), không phải V chính → cụm danh từ.'),
+      fill('Please submit the monthly ___ report by Friday.', ['sales', 'sale', 'sold', 'selling'], 'A', 'Danh từ ghép <b>sales report</b> (báo cáo doanh số). <i>sales</i> là ngoại lệ luôn có -s.'),
+      fill('The company offers a ___ training course for new staff.', ['three-day', 'three-days', 'three days', 'third-day'], 'A', 'Danh từ ghép: số + danh từ đứng trước danh từ chính thì danh từ đó ở <b>số ít</b>, có gạch nối → <b>three-day</b>.'),
+      fill('___ employee must wear an ID badge.', ['Each', 'All', 'Several', 'Many'], 'A', '<i>employee</i> là số ít → <b>Each</b>. <i>All, Several, Many</i> đi với số nhiều.'),
+      fill('We have received very ___ information about the event.', ['little', 'few', 'many', 'several'], 'A', '<i>information</i> không đếm được → <b>little</b>. <i>few, many, several</i> đi với danh từ số nhiều.'),
+      fill('___ having little experience, Ms. Park was hired as a manager.', ['Despite', 'Although', 'Even though', 'Because'], 'A', 'Sau chỗ trống là <i>having…</i> (V-ing, không có V chính) → cần <b>giới từ</b>. Nghĩa “mặc dù” → <b>Despite</b>.'),
+      fill('The event continued despite ___ it was raining heavily.', ['the fact that', 'that', 'of', 'the fact'], 'A', '<i>despite</i> là giới từ, muốn đi với câu (<i>it was raining</i>) phải thêm <b>the fact that</b>.')
     ]
   };
 
