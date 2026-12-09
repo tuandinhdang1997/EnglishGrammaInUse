@@ -254,7 +254,12 @@
             '<div class="box mint"><h4>Chủ động</h4><p>Chủ ngữ <b>tự làm</b> hành động.</p><p class="ex">The manager <b>signed</b> the contract.</p></div>' +
             '<div class="box coral"><h4>Bị động</h4><p>Chủ ngữ <b>bị / được</b> làm.</p><p class="ex">The contract <b>was signed</b> by the manager.</p></div>' +
             '</div>' +
-            '<p class="formula">Bị động = <b>be + V3</b></p>'
+            '<p class="formula">Bị động = <b>be + V3</b></p>' +
+            '<h4>➕ Bổ sung: đổi câu chủ động sang bị động trong 3 bước</h4>' +
+            '<ol class="steps"><li><b>Tân ngữ</b> của câu chủ động lên làm <b>chủ ngữ</b> (<i>the contract</i>).</li>' +
+            '<li>Động từ đổi thành <b>be + V3</b>. <b>be</b> chia theo <b>thì</b> của động từ cũ và theo <b>chủ ngữ mới</b> (signed → <b>was</b> signed).</li>' +
+            '<li>Chủ ngữ cũ thành <b>by + người làm</b>. Có thể bỏ nếu không cần biết ai làm (<i>by people, by someone</i>).</li></ol>' +
+            '<p class="tip">💡 Vì bước 1 cần có tân ngữ, nên <b>chỉ ngoại động từ mới có bị động</b>. Nội động từ (happen, occur, arrive, rise…) không bao giờ bị động (Mốc 1).</p>'
         },
         {
           title: 'Nhìn dạng động từ là biết',
@@ -272,7 +277,29 @@
             '<tr class="bd"><td>will/can/must… + <b>be + V3</b></td><td>will be bought</td><td><b>Bị động</b></td></tr>' +
             '<tr class="bd"><td>will/can/must… + <b>have been + V3</b></td><td>should have been sent</td><td><b>Bị động</b></td></tr></table>' +
             '<p class="tip">💡 <b>Mẹo nhớ nhanh:</b> thấy <b>be / being / been + V3</b> → bị động. Thấy <b>V-ing</b> → chủ động. Còn lại → chủ động.</p>' +
-            '<p class="tip">⚠️ Trong vở, <i>was being built</i> nằm ở cột chủ động. Thực ra đây là <b>bị động</b> (be + being + V3).</p>'
+            '<p class="tip">⚠️ Trong vở, <i>was being built</i> nằm ở cột chủ động. Thực ra đây là <b>bị động</b> (be + being + V3).</p>' +
+            '<h4>➕ Bổ sung: các dạng bị động vở chưa ghi</h4>' +
+            '<table><tr><th>Dạng</th><th>Ví dụ</th><th>Hay gặp sau</th></tr>' +
+            '<tr class="bd"><td><b>to be + V3</b></td><td>The report needs <b>to be checked</b>.</td><td>need, want, expect, have to…</td></tr>' +
+            '<tr class="bd"><td><b>being + V3</b></td><td>He hates <b>being interrupted</b>.</td><td>giới từ, enjoy, avoid, hate…</td></tr>' +
+            '<tr class="bd"><td><b>be going to be + V3</b></td><td>The road <b>is going to be repaired</b>.</td><td>dự định</td></tr>' +
+            '<tr class="bd"><td><b>get + V3</b></td><td>The box <b>got damaged</b>.</td><td>văn nói, ít gặp trong văn viết</td></tr></table>' +
+            '<p class="tip">⚠️ <b>Bẫy -ed:</b> vở ghi “V quá khứ / V-ed → chủ động”. Đúng khi V-ed đứng ngay sau chủ ngữ (<i>She <b>signed</b> it</i>). Nhưng V-ed đứng sau <b>be / have / being / been</b> là V3 (<i>was signed</i>), còn đứng trước danh từ là tính từ (<i>the signed contract</i>, Mốc 2 và Mốc 4).</p>'
+        },
+        {
+          title: '➕ Bổ sung: bị động ở từng thì',
+          html:
+            '<p>Vở dạy cách <b>nhận ra</b> bị động. Bảng này giúp bạn <b>tự chia</b> được bị động ở thì cần dùng:</p>' +
+            '<table><tr><th>Thì</th><th>Chủ động</th><th>Bị động</th></tr>' +
+            '<tr><td>Hiện tại đơn</td><td>They <b>clean</b> the room.</td><td>The room <b>is cleaned</b>.</td></tr>' +
+            '<tr><td>Quá khứ đơn</td><td>They <b>cleaned</b> the room.</td><td>The room <b>was cleaned</b>.</td></tr>' +
+            '<tr><td>Hiện tại tiếp diễn</td><td>They <b>are cleaning</b> the room.</td><td>The room <b>is being cleaned</b>.</td></tr>' +
+            '<tr><td>Quá khứ tiếp diễn</td><td>They <b>were cleaning</b> the room.</td><td>The room <b>was being cleaned</b>.</td></tr>' +
+            '<tr><td>Hiện tại hoàn thành</td><td>They <b>have cleaned</b> the room.</td><td>The room <b>has been cleaned</b>.</td></tr>' +
+            '<tr><td>Quá khứ hoàn thành</td><td>They <b>had cleaned</b> the room.</td><td>The room <b>had been cleaned</b>.</td></tr>' +
+            '<tr><td>Tương lai đơn</td><td>They <b>will clean</b> the room.</td><td>The room <b>will be cleaned</b>.</td></tr>' +
+            '<tr><td>Động từ khuyết thiếu</td><td>They <b>must clean</b> the room.</td><td>The room <b>must be cleaned</b>.</td></tr></table>' +
+            '<p class="tip">💡 Mẹo: giữ nguyên thì, chỉ thêm <b>be</b> ở đúng dạng rồi đổi động từ chính thành <b>V3</b>. Dấu hiệu thời gian (yesterday, now, since, next week…) cho biết thì, phía sau chỗ trống cho biết chủ động hay bị động.</p>'
         },
         {
           title: 'Chỗ trống cần chủ động hay bị động?',
@@ -282,6 +309,7 @@
             '<div class="duo">' +
             '<div class="box mint"><h4>Phía sau là danh từ → CHỦ ĐỘNG</h4><p>N số ít / số nhiều · tính từ + N · số đếm + N · lượng từ (some, many, all…) + N · a / an / the + N · my / his / their… + N · this / that / these / those + N · him / it / them…</p></div>' +
             '<div class="box coral"><h4>Không có danh từ → BỊ ĐỘNG</h4><p>Giới từ (by, in, to, for…) · trạng từ (carefully…) · thời gian / nơi chốn (yesterday, last week…) · hết câu · hết mệnh đề (dấu phẩy hoặc liên từ)</p></div>' +
+            '<p class="tip">💡 Vở có ghi “<i>they…</i>” trong danh sách bị động: nghĩa là sau chỗ trống là <b>chủ ngữ của một mệnh đề mới</b> (they, we, the company + V…). Mệnh đề trước đã hết, nên chỗ trống vẫn thiếu tân ngữ → bị động. Ví dụ: <i>The order <b>was shipped</b> yesterday, so they will receive it soon.</i></p>' +
             '</div>' +
             '<p><b>Vì sao?</b> Ngoại động từ <b>cần</b> tân ngữ. Nếu tân ngữ không đứng phía sau, nó đã được đưa lên làm chủ ngữ, tức là câu bị động.</p>' +
             '<p class="ex">Ms. Kim ___ the contract. → phía sau là N → <b>signed</b><br>The contract ___ yesterday. → phía sau là thời gian → <b>was signed</b></p>'
@@ -291,7 +319,39 @@
           html:
             '<p><b>start, begin, rise, work</b> (vở ghi thêm <i>played</i>): phía sau thường là thời gian hoặc giới từ nhưng vẫn <b>chia chủ động</b>.</p>' +
             '<p class="ex">The meeting <b>starts</b> at 9 a.m. <span class="vi">(không viết “is started”)</span></p>' +
-            '<p class="tip">💡 Ngoại lệ hiếm gặp: động từ có 2 tân ngữ (give, send, offer, award…) có thể bị động mà phía sau vẫn có danh từ. Ví dụ: <i>She <b>was given</b> a prize.</i></p>'
+            '<h4>➕ Vì sao các từ này “đặc biệt”?</h4>' +
+            '<table><tr><th>Từ</th><th>Thật ra là</th><th>Khi nào bị động được?</th></tr>' +
+            '<tr><td>rise</td><td>Nội động từ thuần</td><td><b>Không bao giờ</b> (muốn nói “được nâng lên” dùng <i>was raised</i>)</td></tr>' +
+            '<tr><td>work</td><td>Nội động từ khi nghĩa “làm việc, hoạt động”</td><td>Hầu như không: <i>The machine <b>works</b> well.</i></td></tr>' +
+            '<tr><td>start, begin</td><td>Dùng được cả nội lẫn ngoại</td><td>Chủ ngữ là <b>sự kiện, lịch</b> (meeting, class, concert) → chủ động. Có <b>người khởi xướng</b> → bị động được: <i>The project <b>was started</b> by Mr. Lee in 2020.</i></td></tr>' +
+            '<tr><td>open, close, change, increase, improve</td><td>Cùng kiểu với start / begin</td><td><i>The store <b>opens</b> at 9.</i> nhưng <i>The store <b>was opened</b> in 2010</i> (có người mở).</td></tr>' +
+            '<tr><td>play</td><td>Ngoại động từ</td><td>Chủ ngữ là người chơi → chủ động (<i>The team <b>played</b> well</i>). Chủ ngữ là trận đấu, bản nhạc → bị động (<i>The match <b>was played</b> in the rain</i>).</td></tr></table>'
+        },
+        {
+          title: '➕ Bổ sung: bị động mà phía sau vẫn có từ (bẫy TOEIC)',
+          html:
+            '<p>Quy tắc “phía sau có danh từ → chủ động” đúng với phần lớn câu. Có 4 trường hợp phía sau vẫn còn từ mà câu vẫn bị động:</p>' +
+            '<table><tr><th>Trường hợp</th><th>Ví dụ</th></tr>' +
+            '<tr><td><b>1. Động từ có 2 tân ngữ:</b> give, send, offer, award, grant, show, tell, pay, promise</td><td>She <b>was given</b> <u>a prize</u>.<br>Mr. Ito <b>was offered</b> <u>the job</u>.</td></tr>' +
+            '<tr><td><b>2. Gọi tên, bổ nhiệm:</b> name, appoint, elect, consider, call + danh từ chỉ chức danh</td><td>Ms. Ray <b>was appointed</b> <u>manager</u>.<br>He <b>was named</b> <u>employee of the month</u>.</td></tr>' +
+            '<tr><td><b>3. be + V3 + to V:</b> be required / expected / asked / advised / encouraged / scheduled / allowed to</td><td>All staff <b>are required</b> <u>to attend</u>.<br>The work <b>is expected</b> <u>to finish</u> in May.</td></tr>' +
+            '<tr><td><b>4. be + V3 + giới từ cố định:</b> be located in, be based in, be interested in, be involved in, be satisfied with, be equipped with, be committed to, be composed of</td><td>Our office <b>is located</b> <u>in</u> Hanoi.<br>Customers <b>are satisfied</b> <u>with</u> the service.</td></tr></table>' +
+            '<p class="tip">💡 Trường hợp 3 rất hay ra ở Part 5: thấy chỗ trống đứng trước <b>to + V</b> và chủ ngữ là người <b>được yêu cầu / được mong đợi</b> → chọn bị động.</p>' +
+            '<h4>Ngoại động từ nhưng không dùng bị động</h4>' +
+            '<p>Một số động từ chỉ trạng thái có tân ngữ nhưng <b>không chia bị động</b>: <b>have</b> (sở hữu), <b>cost</b>, <b>lack</b>, <b>resemble</b>, <b>suit</b>, <b>fit</b>, <b>weigh</b>.</p>' +
+            '<p class="ex">This jacket <b>cost</b> $40. <span class="vi">(❌ was cost)</span><br>The hotel <b>lacks</b> parking space.</p>' +
+            '<h4>Nhờ ai làm gì: have / get + O + V3</h4>' +
+            '<p class="ex">I <b>had</b> my car <b>repaired</b>. <span class="vi">(tôi nhờ người sửa xe)</span><br>Please <b>get</b> the documents <b>signed</b> by Friday.</p>' +
+            '<p class="tip">💡 Sau tân ngữ dùng <b>V3</b> vì tân ngữ (xe, tài liệu) <b>bị</b> sửa, <b>được</b> ký.</p>'
+        },
+        {
+          title: 'Ghi chú về vở của bạn',
+          html:
+            '<p>Mình đã đối chiếu 4 trang vở ngày 09/11 với tài liệu ngữ pháp. Các quy tắc cô dạy đều đúng; các mục có dấu ➕ là phần mình thêm vào cho đủ.</p>' +
+            '<p>• <i>was being built</i>: vở để ở cột chủ động, đúng ra là <b>bị động</b> (be + being + V3).</p>' +
+            '<p>• <i>played</i> trong danh sách từ đặc biệt: <i>play</i> là ngoại động từ và vẫn có bị động (<i>The match was played…</i>). Chỉ chia chủ động khi chủ ngữ là người chơi. Bạn nên hỏi lại cô ý cô muốn ghi.</p>' +
+            '<p>• <i>start, begin</i>: vở gọi là “nội động từ đặc biệt”. Chính xác hơn là từ dùng được cả nội lẫn ngoại; xem bảng ở mục trên.</p>' +
+            '<p>• Bài tập phân loại cùng ngày: ở cột nội động từ, <b>find, want, read</b> chưa được chấm, nhưng cả ba đều là <b>ngoại</b> động từ (find <u>the key</u>, want <u>a coffee</u>, read <u>a book</u>). <b>wait, agree, smile, sleep, cry</b> là nội động từ.</p>'
         }
       ],
       questions: [
@@ -314,7 +374,22 @@
         { q: 'Visitors must ___ their ID cards.', opts: ['show', 'be shown'], a: 'show', why: 'Phía sau là <i>their ID cards</i> (tính từ sở hữu + N) → chủ động.' },
         { q: 'The results ___ next week.', opts: ['will be announced', 'will announce'], a: 'will be announced', why: 'Phía sau là <i>next week</i> (thời gian) → bị động.' },
         { q: 'The machine ___ now.', opts: ['is being repaired', 'is repairing'], a: 'is being repaired', why: 'Phía sau là <i>now</i> rồi hết câu → bị động (be + being + V3).' },
-        { q: 'The company ___ 20 new staff this year.', opts: ['has hired', 'has been hired'], a: 'has hired', why: 'Phía sau là <i>20 new staff</i> (số đếm + N) → chủ động.' }
+        { q: 'The company ___ 20 new staff this year.', opts: ['has hired', 'has been hired'], a: 'has hired', why: 'Phía sau là <i>20 new staff</i> (số đếm + N) → chủ động.' },
+        // phần ➕ bổ sung
+        cdbd('to be completed', 'bd', '<b>to be + V3</b> → bị động (dạng nguyên mẫu).'),
+        cdbd('being interviewed', 'bd', '<b>being + V3</b> → bị động (dạng V-ing).'),
+        cdbd('got damaged', 'bd', '<b>get + V3</b> → bị động (văn nói).'),
+        { q: 'All employees ___ to attend the safety training.', opts: ['are required', 'require'], a: 'are required', why: 'Cấu trúc <b>be required to + V</b>: nhân viên <b>được yêu cầu</b>. Phía sau là <i>to + V</i> nhưng vẫn bị động.' },
+        { q: 'Ms. Lopez ___ a bonus for her excellent work.', opts: ['was given', 'gave'], a: 'was given', why: '<i>give</i> có 2 tân ngữ. Cô Lopez <b>được</b> thưởng → <b>was given</b> dù phía sau còn danh từ <i>a bonus</i>.' },
+        { q: 'Mr. Tan ___ manager of the Tokyo branch last month.', opts: ['was appointed', 'appointed'], a: 'was appointed', why: '<b>be appointed + chức danh</b>: ông Tan <b>được</b> bổ nhiệm. <i>manager</i> là chức danh, không phải tân ngữ.' },
+        { q: 'The new office ___ in the city center.', opts: ['is located', 'locates'], a: 'is located', why: 'Cụm cố định <b>be located in</b> (nằm ở).' },
+        { q: 'The accident ___ late last night.', opts: ['happened', 'was happened'], a: 'happened', why: '<i>happen</i> là nội động từ → không có bị động.' },
+        { q: 'This jacket ___ only $40.', opts: ['cost', 'was cost'], a: 'cost', why: '<i>cost</i> là động từ chỉ trạng thái, không dùng bị động.' },
+        { q: 'The concert ___ at 8 p.m. tonight.', opts: ['begins', 'is begun'], a: 'begins', why: 'Chủ ngữ là sự kiện theo lịch → <i>begin</i> chia <b>chủ động</b>.' },
+        { q: 'The project ___ in 2020 by the previous director.', opts: ['was started', 'started'], a: 'was started', why: 'Có người khởi xướng (<i>by the previous director</i>) → <i>start</i> dùng bị động.' },
+        { q: 'Customers ___ with the new service.', opts: ['are satisfied', 'satisfy'], a: 'are satisfied', why: 'Cụm cố định <b>be satisfied with</b> (hài lòng với).' },
+        { q: 'The documents need to ___ by Friday.', opts: ['be signed', 'sign'], a: 'be signed', why: 'Phía sau là <i>by Friday</i> (giới từ) → bị động dạng nguyên mẫu <b>to be + V3</b>.' },
+        { q: 'I had my car ___ at the garage yesterday.', opts: ['repaired', 'repair'], a: 'repaired', why: '<b>have + O + V3</b>: xe <b>được</b> sửa (nhờ người khác làm).' }
       ]
     },
 
