@@ -1,7 +1,7 @@
 /* Câu hỏi lấy từ 2 file PDF trong "Tài liệu":
    - KTDG: "ĐỀ KTĐG BUỔI 10.3 – V chính / V phụ" (61 câu)
    - BOTRO: "BỔ TRỢ TỪ ĐẾN CHỦ ĐỘNG BỊ ĐỘNG" (65 câu)
-   File gốc không có đáp án. Đáp án và giải thích dưới đây do Claude soạn theo phương pháp trong vở ghi.
+   File gốc không có đáp án. Đáp án và giải thích dưới đây do Claude soạn.
    Câu có `also` = đáp án khác cũng chấp nhận được. */
 (function () {
   'use strict';
@@ -165,7 +165,7 @@
       id: 6, icon: '🧩', extra: true,
       title: 'Từ loại: danh từ, tính từ, trạng từ',
       short: 'Nhìn vị trí chỗ trống để chọn đúng loại từ',
-      date: 'File bổ trợ, câu 1–15',
+      date: '',
       sections: [
         {
           title: 'Nhận diện bằng đuôi từ',
@@ -191,7 +191,7 @@
       id: 7, icon: '🔗', extra: true,
       title: 'Chọn đại từ quan hệ',
       short: 'who, whom, whose, which, when, where',
-      date: 'File bổ trợ, câu 16–25',
+      date: '',
       sections: [
         {
           title: 'Bảng chọn nhanh',
@@ -220,7 +220,7 @@
       id: 8, icon: '⚖️', extra: true,
       title: 'Hòa hợp chủ ngữ – động từ',
       short: 'Chủ ngữ số ít hay số nhiều?',
-      date: 'File bổ trợ, câu 26–40',
+      date: '',
       sections: [
         {
           title: 'Tìm đúng chủ ngữ chính',

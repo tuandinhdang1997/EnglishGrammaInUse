@@ -30,7 +30,7 @@
     icon: '🧱',
     title: 'Liên từ (1): Câu đơn hay cụm danh từ?',
     short: 'Câu đơn có V chính, cụm danh từ thì không',
-    date: 'Vở ghi: Liên từ, phần 1',
+    date: '',
     sections: [
       {
         title: 'Ý tưởng chính: hai “khối” xây nên câu',
@@ -45,8 +45,8 @@
           '<p class="ex">the sharp <b>rise</b> in price<br>the recently submitted <b>report</b></p></div>' +
           '</div>' +
           '<p class="tip">💡 Hai ví dụ cùng nghĩa nhưng khác hình thức: bên trái có động từ được chia (<i>rose, was submitted</i>), bên phải chỉ có danh từ và các từ bổ nghĩa cho nó.</p>' +
-          '<h4>➕ Bổ sung: câu đơn không phải lúc nào cũng có O</h4>' +
-          '<p>Vở ghi <b>S + Vc + O</b>, nhưng tân ngữ chỉ có khi V chính là ngoại động từ ở thể chủ động. Câu đơn có 4 dạng hay gặp:</p>' +
+          '<h4>Câu đơn không phải lúc nào cũng có O</h4>' +
+          '<p>Tân ngữ (O) chỉ có khi V chính là ngoại động từ ở thể chủ động. Câu đơn có 4 dạng hay gặp:</p>' +
           '<table><tr><th>Dạng</th><th>Ví dụ</th></tr>' +
           '<tr><td>S + V (nội động từ, Mốc 1)</td><td>The meeting <b>started</b>.</td></tr>' +
           '<tr><td>S + V + O (ngoại động từ)</td><td>The manager <b>approved</b> the budget.</td></tr>' +
@@ -75,14 +75,14 @@
           '<p class="tip">💡 Trong cụm danh từ: đứng trước <b>danh từ</b> là <b>tính từ</b>, đứng trước <b>tính từ / V-ing / V3</b> là <b>trạng từ</b> (-ly). Ví dụ: <i>a <b>careful</b> plan</i>, <i>a <b>carefully</b> planned event</i>.</p>'
       },
       {
-        title: '➕ Bổ sung về cụm danh từ (vở chưa ghi, TOEIC hay hỏi)',
+        title: 'Cụm danh từ: các điểm TOEIC hay hỏi',
         html:
           '<h4>1. Danh từ ghép: N + N</h4>' +
           '<p>Danh từ đứng trước bổ nghĩa cho danh từ chính, giống một tính từ. Danh từ đứng trước thường ở <b>số ít</b>.</p>' +
           '<p class="ex">a <b>sales</b> report · the <b>customer service</b> team · a <b>three-day</b> workshop (❌ three-days)</p>' +
           '<p class="tip">💡 <i>sales</i> (doanh số) và <i>customs</i> (hải quan) là ngoại lệ, luôn có -s.</p>' +
           '<h4>2. Phần bổ nghĩa đứng sau danh từ chính</h4>' +
-          '<p>Vở chỉ ghi phần đứng trước. Thật ra danh từ còn có thể có phần đứng sau, cả cụm vẫn là cụm danh từ:</p>' +
+          '<p>Ngoài phần đứng trước, danh từ còn có thể có phần đứng sau. Cả cụm vẫn là cụm danh từ:</p>' +
           '<table><tr><th>Phần đứng sau</th><th>Ví dụ</th></tr>' +
           '<tr><td>Cụm giới từ</td><td>the rise <b>in prices</b></td></tr>' +
           '<tr><td>V-ing / V3 (V phụ, Mốc 4)</td><td>the products <b>delivered yesterday</b> · employees <b>working overtime</b></td></tr>' +
@@ -114,12 +114,13 @@
           '<tr><td>the newly opened branch</td><td>Cụm N</td><td>the + adv + V3 + N</td></tr>' +
           '<tr><td>The branch opened last month.</td><td>Câu đơn</td><td>Có V chính <i>opened</i></td></tr>' +
           '<tr><td>the heavy traffic on the highway</td><td>Cụm N</td><td><i>on the highway</i> chỉ bổ nghĩa thêm, cả cụm vẫn không có V chính</td></tr></table>' +
-          '<p class="tip">⚠️ Bẫy hay gặp: từ vừa là danh từ vừa là động từ (<i>rise, increase, change, delay, report, plan</i>). Có <i>a / the / my…</i> hoặc tính từ đứng trước thì đó là danh từ.</p>'
+          '<p class="tip">⚠️ Bẫy hay gặp: từ vừa là danh từ vừa là động từ (<i>rise, increase, change, delay, report, plan</i>). Có <i>a / the / my…</i> hoặc tính từ đứng trước thì đó là danh từ.</p>' +
+          '<p class="tip">✍️ Luyện thêm: <b>Làm nguyên đề → Bài phân loại: Câu đơn hay cụm danh từ</b> (60 câu, có lời giải từng câu).</p>'
       },
       {
         title: 'Áp dụng: liên từ + câu đơn, giới từ + cụm danh từ',
         html:
-          '<p>Vở mới ghi phần 1. Đây là chỗ kiến thức trên được dùng trong TOEIC Part 5 (dạng rất hay ra), mình viết trước để bạn thấy vì sao phải phân biệt:</p>' +
+          '<p>Đây là lý do phải phân biệt câu đơn và cụm danh từ: dạng chọn liên từ hay giới từ ra rất nhiều trong TOEIC Part 5.</p>' +
           '<div class="duo">' +
           '<div class="box sky"><h4>Liên từ + CÂU ĐƠN</h4><p>because · although / even though · while · when · if · unless</p><p class="ex"><b>Although</b> it rained heavily, the event continued.</p></div>' +
           '<div class="box mint"><h4>Giới từ + CỤM DANH TỪ</h4><p>because of / due to · despite / in spite of · during</p><p class="ex"><b>Despite</b> the heavy rain, the event continued.</p></div>' +
@@ -130,19 +131,11 @@
           '<tr><td>Trong khi / trong suốt</td><td>while</td><td>during</td></tr>' +
           '<tr><td>Trước / sau / cho đến khi</td><td colspan="2">before, after, until: dùng được cả hai</td></tr></table>' +
           '<p class="tip">💡 Cách làm: nhìn phần <b>sau chỗ trống</b> (tới dấu phẩy hoặc hết câu). Có V chính → chọn liên từ. Không có V chính → chọn giới từ.</p>' +
-          '<h4>➕ Bổ sung: các bẫy hay gặp</h4>' +
+          '<h4>Các bẫy hay gặp</h4>' +
           '<p>• Giới từ đi được với <b>V-ing</b>, vì V-ing ở đây đóng vai danh từ: <i><b>Despite</b> having little experience, Ms. Park was hired.</i></p>' +
           '<p>• Muốn dùng <i>despite / because of</i> với một câu thì thêm <b>the fact that</b>: <i>despite <b>the fact that</b> it rained</i>.</p>' +
           '<p>• ❌ <i>despite of</i>. Chỉ có <b>despite</b> hoặc <b>in spite of</b>.</p>' +
           '<p>• <i>since</i> và <i>as</i> cũng là liên từ nghĩa “vì”: <i><b>Since</b> the printer is broken, …</i>. Riêng <i>since</i> còn nghĩa “kể từ khi”, đi được với cả câu và cụm danh từ (<i>since 2020</i>).</p>'
-      },
-      {
-        title: 'Ghi chú về vở của bạn',
-        html:
-          '<p>Cuối trang vở có đáp án bài “Phân biệt câu đơn và cụm danh từ” cho câu 1–30: <b>câu đơn</b> là 5, 7, 9, 10, 12, 16, 18, 24, 27; còn lại là cụm danh từ. Câu 1 và câu 21 lúc đầu ghi vào dòng câu đơn rồi gạch đi.</p>' +
-          '<p>Đề đầy đủ (60 câu) đã có trong app: mục <b>Làm nguyên đề → “Bài tập trên lớp: Câu đơn hay cụm danh từ”</b>, kèm lời giải từng câu.</p>' +
-          '<p class="tip">⚠️ Khi đối chiếu với đề, đáp án trong vở <b>lệch 4 câu</b>: <i>2. The cat is sleeping on the sofa</i>, <i>13. The coffee smells delicious</i>, <i>21. The sun rises in the east</i> đều có V chính nên là <b>câu đơn</b> (vở ghi cụm danh từ); <i>10. His frustrated staff</i> không có V chính nên là <b>cụm danh từ</b> (vở ghi câu đơn). Có thể lúc chép bị lệch số câu; bạn nên hỏi lại cô.</p>' +
-          '<p><b>Mình đã kiểm tra trang vở:</b> các ý cô ghi đều đúng nhưng còn vắn tắt. Các mục có dấu ➕ là phần mình thêm: các dạng câu đơn (không phải lúc nào cũng có O), danh từ ghép, phần bổ nghĩa đứng sau danh từ, lượng từ, và các bẫy liên từ / giới từ.</p>'
       }
     ],
     questions: [
@@ -178,7 +171,7 @@
       fill('Please do not use your phone ___ the presentation.', ['during', 'while', 'although', 'because'], 'A', '<i>the presentation</i>' + GIOI + ' Nghĩa “trong suốt” → <b>during</b>.'),
       fill('Please do not use your phone ___ the manager is speaking.', ['while', 'during', 'despite', 'because of'], 'A', '<i>the manager is speaking</i> có V chính <i>is speaking</i>' + LIEN + ' Nghĩa “trong khi” → <b>while</b>.'),
 
-      // phần ➕ bổ sung
+      // câu cho các điểm mở rộng
       kind('the report that Mr. Lee submitted yesterday', 'cum', 'Danh từ chính là <i>report</i>; <i>that Mr. Lee submitted yesterday</i> là mệnh đề quan hệ bổ nghĩa cho nó. <i>submitted</i> là V chính của mệnh đề quan hệ, không phải của cả câu → vẫn là cụm danh từ.'),
       kind('the products delivered to the warehouse', 'cum', '<i>delivered</i> đứng sau danh từ là V phụ (V3 rút gọn, Mốc 4), không phải V chính → cụm danh từ.'),
       fill('Please submit the monthly ___ report by Friday.', ['sales', 'sale', 'sold', 'selling'], 'A', 'Danh từ ghép <b>sales report</b> (báo cáo doanh số). <i>sales</i> là ngoại lệ luôn có -s.'),
@@ -247,7 +240,7 @@
   var C = 'cau', N = 'cum';
   var PL = [
     [1, 'A breathtaking view', N, 'a + adj + N. Không có V chính.'],
-    [2, 'The cat is sleeping on the sofa', C, 'Có V chính <i>is sleeping</i> (chủ ngữ <i>The cat</i>). ⚠️ Vở ghi câu này là cụm danh từ, nhưng <i>is sleeping</i> là động từ được chia nên đây là câu đơn.'],
+    [2, 'The cat is sleeping on the sofa', C, 'Có V chính <i>is sleeping</i> (chủ ngữ <i>The cat</i>).'],
     [3, 'Potential risks', N, 'adj + N số nhiều. Không có V chính.'],
     [4, 'The rising sun', N, '<i>rising</i> đứng trước danh từ là V-ing làm tính từ (V phụ), không phải V chính.'],
     [5, 'He works as a software engineer', C, 'Có V chính <i>works</i>.'],
@@ -255,10 +248,10 @@
     [7, 'Practice makes perfect', C, '<i>Practice</i> là danh từ làm chủ ngữ, <i>makes</i> là V chính (có -s vì chủ ngữ số ít).'],
     [8, 'A significant increase', N, 'Sau <i>a</i> + tính từ nên <i>increase</i> là danh từ. Không có V chính.'],
     [9, 'She speaks English fluently', C, 'Có V chính <i>speaks</i>.'],
-    [10, 'His frustrated staff', N, 'TTSH + V3 làm tính từ + N. Không có V chính. ⚠️ Vở ghi câu này là câu đơn, nhưng <i>frustrated</i> đứng trước danh từ <i>staff</i> nên chỉ là tính từ.'],
+    [10, 'His frustrated staff', N, 'TTSH + V3 làm tính từ + N. Không có V chính. <i>frustrated</i> đứng trước danh từ <i>staff</i> nên chỉ là tính từ.'],
     [11, 'Environmental protection', N, 'adj + N. Không có V chính.'],
     [12, 'Water boils at 100 degrees Celsius', C, 'Có V chính <i>boils</i>.'],
-    [13, 'The coffee smells delicious', C, 'Có V chính <i>smells</i> (động từ nối, đi với tính từ <i>delicious</i>, giống <i>is delicious</i>). ⚠️ Vở ghi câu này là cụm danh từ.'],
+    [13, 'The coffee smells delicious', C, 'Có V chính <i>smells</i> (động từ nối, đi với tính từ <i>delicious</i>, giống <i>is delicious</i>).'],
     [14, 'An exciting match', N, 'an + V-ing làm tính từ + N. Không có V chính.'],
     [15, 'Social media platforms', N, 'adj + danh từ ghép (<i>media platforms</i>). Không có V chính.'],
     [16, 'Learning a new language takes time', C, '<i>Learning a new language</i> là chủ ngữ (V-ing làm danh từ), <i>takes</i> là V chính.'],
@@ -266,7 +259,7 @@
     [18, 'They visited the museum yesterday', C, 'Có V chính <i>visited</i>.'],
     [19, 'Renewable energy sources', N, 'adj + danh từ ghép (<i>energy sources</i>). Không có V chính.'],
     [20, 'A broken vase', N, 'a + V3 làm tính từ + N (bình <b>bị</b> vỡ). Không có V chính.'],
-    [21, 'The sun rises in the east.', C, 'Có V chính <i>rises</i>, câu còn có dấu chấm cuối. ⚠️ Vở lúc đầu ghi câu đơn rồi gạch đi chuyển sang cụm danh từ; đáp án đúng là câu đơn.'],
+    [21, 'The sun rises in the east.', C, 'Có V chính <i>rises</i>, câu còn có dấu chấm cuối.'],
     [22, 'Effective communication skills', N, 'adj + danh từ ghép (<i>communication skills</i>). Không có V chính.'],
     [23, 'Modern infrastructure', N, 'adj + N. Không có V chính.'],
     [24, 'The city is very crowded at night', C, 'Có V chính <i>is</i>; <i>crowded</i> ở đây là tính từ sau <i>be</i>.'],
@@ -315,15 +308,14 @@
     };
   });
   var GUIDE_PL =
-    '<p>Bài tập trên lớp: phân loại 60 cụm từ / câu. Mỗi câu chỉ cần trả lời một câu hỏi:</p>' +
+    '<p>Phân loại 60 cụm từ / câu. Mỗi câu chỉ cần trả lời một câu hỏi:</p>' +
     '<ol class="steps">' +
     '<li><b>Có động từ được chia không?</b> (có thì, đi với chủ ngữ: <i>is sleeping, works, makes, finished, smells…</i>) Có → <b>câu đơn</b>.</li>' +
     '<li><b>Không có</b>, chỉ có danh từ và các từ đứng trước bổ nghĩa (a / the / my, tính từ, V-ing, V3) → <b>cụm danh từ</b>.</li>' +
     '<li><b>Bẫy 1:</b> V-ing / V3 đứng <b>trước danh từ</b> chỉ là tính từ: <i>the rising sun, a broken vase, his frustrated staff</i> → cụm danh từ.</li>' +
     '<li><b>Bẫy 2:</b> từ vừa là danh từ vừa là động từ. <i>Technology <b>changes</b> our lives</i>: sau chủ ngữ, có tân ngữ → V chính. <i>Practice <b>makes</b> perfect</i>: <i>Practice</i> là chủ ngữ.</li>' +
     '<li><b>Bẫy 3:</b> động từ nối <i>smell, look, seem, become</i> + tính từ vẫn là V chính: <i>The coffee <b>smells</b> delicious</i> → câu đơn.</li>' +
-    '</ol>' +
-    '<p class="tip">⚠️ Đáp án câu 1–30 trong vở lệch với đáp án ở đây ở 4 câu: <b>2, 13, 21</b> là câu đơn (vở ghi cụm danh từ), <b>10</b> là cụm danh từ (vở ghi câu đơn). Xem giải thích ở từng câu; bạn nên hỏi lại cô cho chắc.</p>';
+    '</ol>';
 
   G.LESSONS.push(LESSON);
   DE6.forEach(function (q) { LESSON.questions.push(q); });
@@ -333,7 +325,7 @@
   var at = 0;
   for (var i = 0; i < G.SETS.length; i++) if (G.SETS[i].id === 'm2') at = i + 1;
   G.SETS.splice(at, 0, SET6, {
-    id: 'phanloai', icon: '🔎', title: 'Bài tập trên lớp: Câu đơn hay cụm danh từ', short: 'Đúng thứ tự như đề gốc',
+    id: 'phanloai', icon: '🔎', title: 'Bài phân loại: Câu đơn hay cụm danh từ', short: '60 câu nhận diện nhanh',
     questions: PHANLOAI, guide: GUIDE_PL
   });
 })();

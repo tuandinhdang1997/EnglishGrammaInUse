@@ -1,6 +1,6 @@
 # Vườn ngữ pháp
 
-Web app học lại ngữ pháp động từ cho TOEIC Part 5, theo vở ghi trên lớp:
+Web app học ngữ pháp động từ cho TOEIC Part 5:
 
 1. Nội động từ / ngoại động từ
 2. Phân từ: V-ing hay V3
@@ -25,7 +25,7 @@ Tiến độ học lưu trong trình duyệt (localStorage), nên mỗi địa c
 | File | Nội dung |
 |---|---|
 | `js/lessons.js` | Lý thuyết và câu hỏi của 5 mốc, bài kiểm tra tổng |
-| `js/sources.js` | Câu hỏi từ 2 file bài tập trên lớp, 3 bài bổ trợ |
+| `js/sources.js` | Câu hỏi từ 2 file bài tập, 3 bài bổ trợ |
 | `js/practice.js` | Đề luyện 60 câu cho Mốc 1 và Mốc 2 |
 | `js/lien-tu.js` | Mốc 6 (câu đơn / cụm danh từ) và đề luyện Mốc 6 |
 | `js/app.js` | Điều hướng, luyện tập, chấm điểm, trang lời giải |

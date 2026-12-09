@@ -107,7 +107,7 @@
     var html = topbar(false) + '<main class="wrap">' +
       '<section class="hero">' +
       '<h1>Học lại ngữ pháp động từ</h1>' +
-      '<p>' + LESSONS.length + ' cột mốc theo đúng vở ghi trên lớp. Mỗi bài: đọc lý thuyết → luyện 10 câu → đúng từ <b>80%</b> là mở khóa bài sau.</p>' +
+      '<p>' + LESSONS.length + ' cột mốc ngữ pháp cho TOEIC Part 5. Mỗi bài: đọc lý thuyết → luyện 10 câu → đúng từ <b>80%</b> là mở khóa bài sau.</p>' +
       '<div class="progress big"><span style="width:' + pct + '%"></span></div>' +
       '<p class="muted">Đã qua <b>' + done + '/' + LESSONS.length + '</b> cột mốc</p>' +
       '</section><ol class="path">';
@@ -196,7 +196,7 @@
 
     var html = topbar('#/') + '<main class="wrap">' +
       '<section class="lesson-head"><span class="big-ico">' + l.icon + '</span><div>' +
-      '<p class="label">' + (l.extra ? 'Bài bổ trợ' : 'Mốc ' + mocNo(l.id)) + ' · ' + l.date + '</p><h1>' + esc(l.title) + '</h1></div></section>' +
+      '<p class="label">' + (l.extra ? 'Bài bổ trợ' : 'Mốc ' + mocNo(l.id)) + (l.date ? ' · ' + l.date : '') + '</p><h1>' + esc(l.title) + '</h1></div></section>' +
       '<nav class="toc">' + l.sections.map(function (s, i) {
         return '<a href="#sec-' + i + '" data-sec="' + i + '">' + (i + 1) + '. ' + esc(s.title) + '</a>';
       }).join('') + '</nav>';
@@ -565,7 +565,7 @@
       '<section class="lesson-head"><span class="big-ico">🧭</span><div><p class="label">Thuộc lòng trang này</p><h1>Sơ đồ tổng: gặp câu chia động từ thì làm gì?</h1></div></section>' +
       '<div class="flow tall">' +
       '<div class="node">Gặp chỗ trống cần chia động từ</div>' +
-      '<div class="node">B1. Câu (hoặc vế câu) <b>đã có V chính</b> chưa?<br><span class="muted">Sau liên từ mà không có chủ ngữ, hoặc đã có V chính khác → chỗ trống là V phụ</span></div>' +
+      '<div class="node">B1. Câu (hoặc vế câu) <b>đã có V chính</b> chưa?<br><span class="muted">Sau liên từ mà không có chủ ngữ (trừ and / but / or), hoặc đã có V chính khác → chỗ trống là V phụ</span></div>' +
       '<div class="split">' +
       '<div class="col"><div class="node sun head"><b>ĐÃ CÓ</b> → chỗ trống là <b>V PHỤ</b></div>' +
       '<div class="node mint">Nội động từ, hoặc phía sau là <b>danh từ</b><br>→ <b>V-ing</b></div>' +
@@ -583,7 +583,7 @@
       '<p>• Danh từ <b>tự làm</b> → V-ing. <b>Bị / được làm</b> → V3. Gây ra cảm xúc → -ing, người cảm thấy → -ed. <span class="muted">(Mốc 2)</span></p>' +
       '<p>• Bị động = <b>be / being / been + V3</b>. <span class="muted">(Mốc 3)</span></p>' +
       '<p>• Mỗi mệnh đề chỉ có <b>1 V chính</b>. <span class="muted">(Mốc 4)</span></p>' +
-      '<p>• Trong MĐQH (who/which…) cũng là V chính. Sau liên từ: có S → V chính, không có S → V phụ. <span class="muted">(Mốc 5)</span></p>' +
+      '<p>• Trong MĐQH (who/which…) cũng là V chính. Sau liên từ: có S → V chính, không có S → V phụ (trừ and / but / or). <span class="muted">(Mốc 5)</span></p>' +
       '<p>• <b>Câu đơn</b> có V chính, <b>cụm danh từ</b> thì không. Liên từ (because, although, while) + câu đơn; giới từ (because of, despite, during) + cụm danh từ. <span class="muted">(Mốc 6)</span></p>' +
       '</article></main>';
   }
