@@ -276,7 +276,20 @@
             '<tr><td>will/can/must… + V</td><td>will send</td><td>Chủ động</td></tr>' +
             '<tr class="bd"><td>will/can/must… + <b>be + V3</b></td><td>will be bought</td><td><b>Bị động</b></td></tr>' +
             '<tr class="bd"><td>will/can/must… + <b>have been + V3</b></td><td>should have been sent</td><td><b>Bị động</b></td></tr></table>' +
-            '<p class="tip">💡 <b>Mẹo nhớ nhanh:</b> thấy <b>be / being / been + V3</b> → bị động. Thấy <b>V-ing</b> → chủ động. Còn lại → chủ động.</p>' +
+            '<div class="box sun"><h4>💡 Mẹo nhớ nhanh: chỉ nhìn 2 chữ CUỐI của cụm động từ</h4>' +
+            '<p>Cụm động từ có thể dài (<i>should have been sent</i>), nhưng bạn chỉ cần nhìn <b>2 chữ cuối cùng</b>:</p>' +
+            '<p class="formula">dạng của <b>be</b> + <b>V3</b> → BỊ ĐỘNG</p>' +
+            '<p>Dạng của <b>be</b> gồm: be, am, is, are, was, were, <b>been</b>, <b>being</b>. <b>Mọi trường hợp khác → CHỦ ĐỘNG.</b></p>' +
+            '<table><tr><th>Cụm động từ</th><th>2 chữ cuối</th><th>Kết luận</th></tr>' +
+            '<tr class="bd"><td>was sent</td><td><b>was</b> + V3</td><td>Bị động</td></tr>' +
+            '<tr class="bd"><td>will be bought</td><td><b>be</b> + V3</td><td>Bị động</td></tr>' +
+            '<tr class="bd"><td>is being made</td><td><b>being</b> + V3</td><td>Bị động</td></tr>' +
+            '<tr class="bd"><td>should have been sent</td><td><b>been</b> + V3</td><td>Bị động</td></tr>' +
+            '<tr><td>is watching</td><td>is + <b>V-ing</b></td><td>Chủ động: chữ cuối là V-ing</td></tr>' +
+            '<tr><td>had been working</td><td>been + <b>V-ing</b></td><td>Chủ động: có <i>been</i> nhưng chữ cuối là V-ing</td></tr>' +
+            '<tr><td>had broken</td><td><b>had</b> + V3</td><td>Chủ động: có V3 nhưng đứng trước là <i>had</i>, không phải <i>be</i></td></tr>' +
+            '<tr><td>takes · wrote</td><td>chỉ có 1 chữ</td><td>Chủ động</td></tr></table>' +
+            '<p>⚠️ Hai chỗ dễ nhầm: <b>been + V-ing</b> vẫn là chủ động; <b>have / has / had + V3</b> (không có <i>been</i>) cũng là chủ động. Phải có <b>be</b> đứng <b>ngay trước</b> V3 mới là bị động.</p></div>' +
             '<p class="tip">⚠️ Trong vở, <i>was being built</i> nằm ở cột chủ động. Thực ra đây là <b>bị động</b> (be + being + V3).</p>' +
             '<h4>➕ Bổ sung: các dạng bị động vở chưa ghi</h4>' +
             '<table><tr><th>Dạng</th><th>Ví dụ</th><th>Hay gặp sau</th></tr>' +
