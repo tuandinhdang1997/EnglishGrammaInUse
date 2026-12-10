@@ -130,7 +130,7 @@
           '<tr><td>Mặc dù</td><td>although, even though, though</td><td>despite, in spite of</td></tr>' +
           '<tr><td>Trong khi / trong suốt</td><td>while</td><td>during</td></tr>' +
           '<tr><td>Trước / sau / cho đến khi</td><td colspan="2">before, after, until: dùng được cả hai</td></tr></table>' +
-          '<p class="tip">💡 Cách làm: nhìn phần <b>sau chỗ trống</b> (tới dấu phẩy hoặc hết câu). Có V chính → chọn liên từ. Không có V chính → chọn giới từ.</p>' +
+          '<p class="tip">💡 Cách làm: nhìn phần <b>sau chỗ trống</b> (tới dấu phẩy hoặc hết câu). Có V chính → chọn liên từ. Không có V chính → chọn giới từ. Bảng đầy đủ các liên từ, giới từ và trạng từ nối ở <b>Mốc 7</b>.</p>' +
           '<h4>Các bẫy hay gặp</h4>' +
           '<p>• Giới từ đi được với <b>V-ing</b>, vì V-ing ở đây đóng vai danh từ: <i><b>Despite</b> having little experience, Ms. Park was hired.</i></p>' +
           '<p>• Muốn dùng <i>despite / because of</i> với một câu thì thêm <b>the fact that</b>: <i>despite <b>the fact that</b> it rained</i>.</p>' +

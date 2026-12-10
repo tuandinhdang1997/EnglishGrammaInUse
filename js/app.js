@@ -37,7 +37,7 @@
   function mocNo(id) { return mainIndex(id) + 1; }
   function unlocked(id) {
     if (state.unlockAll) return true;
-    if (id === 'final') return passed(LESSONS[LESSONS.length - 1].id);
+    if (id === 'final') return true;        // bài kiểm tra tổng: luôn mở (user muốn mở khóa hết)
     if (isSetKey(id)) return true;          // làm nguyên đề: luôn mở
     var i = mainIndex(id);
     if (i < 0) return true;                 // bài bổ trợ: luôn mở
@@ -585,6 +585,7 @@
       '<p>• Mỗi mệnh đề chỉ có <b>1 V chính</b>. <span class="muted">(Mốc 4)</span></p>' +
       '<p>• Trong MĐQH (who/which…) cũng là V chính. Sau liên từ: có S → V chính, không có S → V phụ (trừ and / but / or). <span class="muted">(Mốc 5)</span></p>' +
       '<p>• <b>Câu đơn</b> có V chính, <b>cụm danh từ</b> thì không. Liên từ (because, although, while) + câu đơn; giới từ (because of, despite, during) + cụm danh từ. <span class="muted">(Mốc 6)</span></p>' +
+      '<p>• Chọn nhóm trước, nghĩa sau: + mệnh đề → liên từ; + cụm danh từ → giới từ; đầu câu mới + dấu phẩy → trạng từ nối (However, Therefore). Kết quả → <b>so</b>, nguyên nhân → <b>because</b>. <span class="muted">(Mốc 7)</span></p>' +
       '</article></main>';
   }
 
