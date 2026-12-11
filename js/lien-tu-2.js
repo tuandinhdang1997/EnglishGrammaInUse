@@ -1,6 +1,7 @@
 /* Mốc 7: Liên từ (2) — liên từ, giới từ và trạng từ nối.
    Lý thuyết đã đối chiếu và sửa lại từ bảng "Buổi 10: Liên từ"; bài tập lấy từ ảnh user gửi 10/12/2026,
-   đáp án và giải thích do Claude soạn. */
+   đáp án và giải thích do Claude soạn. Mục "Phía sau là cụm danh từ hay mệnh đề?" và đề Nhận biết (44 câu)
+   do Claude soạn thêm 11/12/2026. */
 (function () {
   'use strict';
   var G = window.GRAMMAR;
@@ -22,7 +23,51 @@
           '<tr><td><b>Giới từ</b></td><td>Cụm danh từ hoặc V-ing (không có V chính)</td><td><b>Despite</b> the rain, …<br><b>Because of</b> his efforts, …</td></tr>' +
           '<tr><td><b>Liên từ</b></td><td>Mệnh đề: S + V chính</td><td><b>Although</b> it rained, …<br><b>Because</b> he worked hard, …</td></tr>' +
           '<tr><td><b>Trạng từ nối</b></td><td>Đứng đầu câu mới (sau dấu chấm hoặc chấm phẩy), theo sau là dấu phẩy</td><td>It rained. <b>However,</b> we went out.</td></tr></table>' +
-          '<p class="tip">💡 Phân biệt mệnh đề và cụm danh từ: xem lại Mốc 6. Mệnh đề có V chính, cụm danh từ thì không.</p>'
+          '<p class="tip">💡 Cách nhận ra phía sau là mệnh đề hay cụm danh từ: xem ngay mục tiếp theo.</p>'
+      },
+      {
+        title: 'Phía sau là cụm danh từ hay mệnh đề?',
+        html:
+          '<p>Đây là bước quyết định của cả bài: nhận đúng phía sau chỗ trống là <b>mệnh đề</b> hay <b>cụm danh từ / V-ing</b> thì loại được ngay các đáp án sai nhóm.</p>' +
+          '<div class="duo">' +
+          '<div class="box sky"><h4>Mệnh đề</h4><p>Là một câu đơn nằm bên trong câu lớn: có <b>chủ ngữ + V chính</b> (động từ chia thì).</p>' +
+          '<p class="formula">S + V chính (+ …)</p>' +
+          '<p class="ex">because <b>the store closed</b> early<br>although <b>prices have risen</b><br>when <b>the order is shipped</b></p></div>' +
+          '<div class="box mint"><h4>Cụm danh từ / cụm V-ing</h4><p><b>Không có V chính</b>. Cả cụm chỉ đóng vai <b>1 danh từ</b>.</p>' +
+          '<p class="formula">(a / the / his…) + … + N &nbsp;·&nbsp; V-ing + …</p>' +
+          '<p class="ex">because of <b>the bad weather</b><br>despite <b>the rise in prices</b><br>after <b>shipping the order</b></p></div>' +
+          '</div>' +
+          '<h4>Xét trong 3 bước</h4>' +
+          '<ol class="steps">' +
+          '<li><b>Cắt đúng phần phía sau.</b> Chỗ trống ở đầu câu → xét tới dấu phẩy. Chỗ trống ở giữa câu → xét tới hết câu.</li>' +
+          '<li><b>Tìm động từ chia thì</b> trong phần đó: <i>is, are, was, rose, works, has finished, will open, can be shipped…</i></li>' +
+          '<li>Có → <b>mệnh đề</b> → chọn liên từ. Không có (chỉ có danh từ, tính từ, V-ing, V3) → <b>cụm danh từ / V-ing</b> → chọn giới từ.</li>' +
+          '</ol>' +
+          '<h4>Dấu hiệu nhìn là biết</h4>' +
+          '<table><tr><th>Phần phía sau bắt đầu bằng</th><th>Là</th><th>Ví dụ</th></tr>' +
+          '<tr><td><b>I, you, he, she, we, they</b></td><td>Mệnh đề</td><td>because <b>she was</b> sick</td></tr>' +
+          '<tr><td><b>there is / there are / there was…</b></td><td>Mệnh đề</td><td>although <b>there was</b> a delay</td></tr>' +
+          '<tr><td><b>V-ing</b></td><td>Cụm V-ing</td><td>before <b>leaving</b> the office</td></tr>' +
+          '<tr><td>Mốc thời gian: <b>last year, next week, 5 p.m.</b></td><td>Cụm danh từ</td><td>since <b>last year</b></td></tr>' +
+          '<tr><td><b>a / an / the, my / his / their, this, many, some…</b></td><td>Chưa kết luận được: đọc tiếp xem có V chính không</td><td>despite <b>the delay</b> → cụm N<br>although <b>the delay was</b> short → mệnh đề</td></tr></table>' +
+          '<p class="tip">💡 Cặp hay gặp: <b>he / she / they</b> mở đầu mệnh đề, <b>his / her / their</b> mở đầu cụm danh từ: <i>because <b>he was</b> ill</i> ↔ <i>because of <b>his illness</b></i>.</p>' +
+          '<h4>5 bẫy hay gặp</h4>' +
+          '<table><tr><th>Bẫy</th><th>Ví dụ</th><th>Kết luận</th></tr>' +
+          '<tr><td>1. V3 / V-ing đứng <b>sau</b> danh từ</td><td>despite <b>the documents submitted last week</b></td><td><b>Cụm N.</b> <i>submitted</i> không có <i>be</i> đi trước, phía sau không có tân ngữ → V3 bổ nghĩa cho <i>documents</i> (Mốc 4). So sánh: <i>the documents <b>were submitted</b></i> → mệnh đề.</td></tr>' +
+          '<tr><td>2. Danh từ có <b>who / which / that</b> theo sau</td><td>because of <b>the storm that hit the coast</b></td><td><b>Cụm N.</b> <i>hit</i> là V của phần <i>that…</i>, chỉ bổ nghĩa cho <i>storm</i> (Mốc 5). <i>that</i> có thể bị lược: <i>despite the small budget <b>(that) it was given</b></i>.</td></tr>' +
+          '<tr><td>3. Chủ ngữ rất dài</td><td>although <b>the number of people who applied was</b> small</td><td><b>Mệnh đề.</b> V chính <b>was</b> nằm ở cuối, sau cả cụm chủ ngữ dài. Đọc hết phần phía sau rồi mới kết luận.</td></tr>' +
+          '<tr><td>4. Từ vừa là danh từ vừa là động từ</td><td>despite <b>the increase in costs</b><br>although <b>costs increased</b></td><td>Đứng sau <i>a / the / his</i> hoặc tính từ → danh từ. Đứng ngay sau chủ ngữ → V chính. Hay gặp: <i>increase, rise, change, delay, plan, report, request, lack</i>.</td></tr>' +
+          '<tr><td>5. <b>the fact that</b> + mệnh đề</td><td>despite <b>the fact that it rained</b></td><td><b>Cụm N.</b> Danh từ chính là <b>fact</b>, phần <i>that…</i> chỉ giải thích cho fact → đi với giới từ: <i>despite / due to / because of the fact that…</i></td></tr></table>' +
+          '<p class="tip">💡 Mẹo chung cho bẫy 1, 2, 5: V nằm trong phần <i>who / which / that…</i>, hoặc V3 đứng ngay sau danh từ, thì <b>không tính</b>. Chỉ tính V chia thì đi với <b>danh từ chính</b> của cả phần.</p>' +
+          '<h4>Ngoại lệ: liên từ + V-ing / V3 / tính từ (mệnh đề rút gọn)</h4>' +
+          '<p>Khi hai vế có cùng chủ ngữ, một số liên từ được bỏ chủ ngữ và <i>be</i>. Lúc đó sau liên từ chỉ còn V-ing, V3 hoặc tính từ:</p>' +
+          '<table><tr><th>Liên từ</th><th>Còn lại</th><th>Ví dụ</th></tr>' +
+          '<tr><td>while, when, before, after, since</td><td>V-ing</td><td><b>While waiting</b> for the bus, she read the report. <span class="vi">(= While she was waiting)</span></td></tr>' +
+          '<tr><td>once, when, if, unless, as</td><td>V3</td><td><b>Once approved</b>, the plan will start. <span class="vi">(= Once it is approved)</span><br><i>as requested · unless otherwise noted</i></td></tr>' +
+          '<tr><td>if, when, although, though</td><td>Tính từ</td><td><i>if necessary · when possible</i><br><b>Although tired</b>, he kept working.</td></tr></table>' +
+          '<p class="tip">⚠️ Gặp V-ing sau chỗ trống: <b>while</b> + V-ing được, <b>during</b> + V-ing thì không (during chỉ đi với danh từ). ✅ <i>while waiting</i> · ✅ <i>during the wait</i> · ❌ <i>during waiting</i>. Nghĩa “mặc dù” + V-ing thì dùng <b>despite / in spite of</b>: <i>Despite being busy, …</i></p>' +
+          '<p class="tip">💡 Cụm mở đầu bằng <i>what / whether / how</i> đóng vai một danh từ nên đứng sau giới từ được: <i>regardless of <b>whether</b> you agree</i>, <i>depending on <b>how</b> it goes</i>.</p>' +
+          '<p class="tip">✍️ Luyện thêm: <b>Làm nguyên đề → Nhận biết: cụm danh từ hay mệnh đề?</b> (44 câu, có lời giải từng câu).</p>'
       },
       {
         title: 'Giới từ + cụm danh từ / V-ing',
@@ -113,7 +158,7 @@
           '<li><b>Dịch nghĩa</b> để chọn trong nhóm còn lại: vì, mặc dù, kết quả, điều kiện, thời gian…</li></ol>' +
           '<p class="ex">___ the recent high interest rates, many people still apply for loans.<br>' +
           '→ Phía sau là cụm danh từ → giới từ (Despite / Because of…)<br>→ Nghĩa “mặc dù lãi suất cao, vẫn nhiều người vay” → <b>Despite</b></p>' +
-          '<p class="tip">✍️ Luyện thêm: <b>Làm nguyên đề → Bài tập Liên từ</b> (47 câu, có lời giải từng câu).</p>'
+          '<p class="tip">✍️ Luyện thêm trong <b>Làm nguyên đề</b>: <b>Nhận biết: cụm danh từ hay mệnh đề?</b> (44 câu) rồi <b>Bài tập Liên từ</b> (47 câu), đều có lời giải từng câu.</p>'
       }
     ],
     questions: []
@@ -203,8 +248,80 @@
     fill('All staff can join the program ___ their position.', ['regardless of', 'although', 'unless', 'however'], 'A', '<i>their position</i> là cụm danh từ → giới từ <b>regardless of</b> (bất kể).')
   ];
 
+  /* ---------- Nhận biết: cụm danh từ hay mệnh đề? (tự soạn) ---------- */
+  var NDQ = [];
+  var MD = 'Mệnh đề (có S + V chính)', CN = 'Cụm danh từ / V-ing';
+  // gạch dưới viết bằng mã &#95; để app.js không coi đây là chỗ điền đáp án (app thay '___' bằng đáp án)
+  var BL = '<span class="blank">&#95;&#95;&#95;&#95;&#95;&#95;</span>';
+  // Phần 1: s có ___ là chỗ trống, [ ] là phần in đậm cần nhận diện
+  function K(s, t, why) {
+    var item = {
+      src: 'Phần 1 · Nhận diện · câu ' + (NDQ.length + 1), set: 'nhandien', n: NDQ.length + 1, lesson: ID,
+      q: s.replace('___', BL).replace('[', '<b>').replace(']', '</b>') + '<br><span class="vi">→ Phần in đậm là…</span>',
+      opts: [MD, CN], a: t === 'M' ? MD : CN, also: [], why: why, fixed: true
+    };
+    NDQ.push(item);
+  }
+  // Phần 2: chọn từ, đáp án ở vị trí ans, khi làm bài sẽ được xáo
+  var P2N = 0;
+  function C(q, opts, ans, why) {
+    P2N++;
+    NDQ.push({
+      src: 'Phần 2 · Chọn từ · câu ' + P2N, set: 'nhandien', n: NDQ.length + 1, lesson: ID,
+      q: q, opts: opts, a: opts[L.indexOf(ans)], also: [], why: why, fixed: false
+    });
+  }
+  var TOLT = ' → mệnh đề → cần <b>liên từ</b>';
+  var TOGT = ' → cụm danh từ → cần <b>giới từ</b>';
+
+  K('___ [the heavy rain], the outdoor concert went ahead as planned.', 'N', 'the + tính từ + danh từ chính <b>rain</b>, không có V chính' + TOGT + ': <b>Despite</b> the heavy rain, …');
+  K('___ [sales increased sharply last quarter], the company is hiring more staff.', 'M', 'S = <i>sales</i>, V chính = <b>increased</b>' + TOLT + ': <b>Because / Since</b> sales increased…');
+  K('Employees must wear safety helmets ___ [they are working in the factory].', 'M', 'Đại từ chủ ngữ <i>they</i> + V chính <b>are working</b>' + TOLT + ': <b>while / when</b> they are working…');
+  K('___ [the documents submitted last week], the committee approved the plan.', 'N', '<i>submitted</i> đứng ngay sau danh từ, không có <i>be</i> đi trước, phía sau không có tân ngữ → V3 bổ nghĩa (= the documents <i>that were</i> submitted). Danh từ chính <b>documents</b>, không có V chính' + TOGT + ': <b>Based on</b> the documents…');
+  K('___ [the storm that hit the coast last night], many flights were cancelled.', 'N', '<i>hit</i> là V của phần <i>that hit the coast…</i>, chỉ bổ nghĩa cho <b>storm</b>. Cả phần vẫn là một cụm danh từ' + TOGT + ': <b>Because of</b> the storm…');
+  K('___ [there was a delay in shipping], the order arrived on time.', 'M', '<i>there was</i> + danh từ là một câu đơn, có V chính <b>was</b>' + TOLT + ': <b>Although</b> there was a delay…');
+  K('Please read the safety manual ___ [operating the new equipment].', 'N', 'Mở đầu bằng V-ing, không có chủ ngữ → cụm V-ing → đi với giới từ: <b>before</b> operating…');
+  K('___ [the number of visitors who came to the fair was lower than expected], the organizers were satisfied.', 'M', 'Chủ ngữ dài <i>the number of visitors who came to the fair</i> (<i>came</i> thuộc phần who…). V chính của cả phần là <b>was</b>' + TOLT + ': <b>Although</b> the number of visitors… was lower…');
+  K('___ [the recent increase in sales], the company is hiring more staff.', 'N', '<i>increase</i> đứng sau <i>the recent</i> → là danh từ, không phải động từ. Không có V chính' + TOGT + ': <b>Due to</b> the recent increase…');
+  K('___ [the fact that the budget was cut], the project was completed on time.', 'N', 'Có <i>was cut</i> nhưng nằm trong phần <i>that…</i> giải thích cho <b>fact</b>. Danh từ chính là <b>fact</b>' + TOGT + ': <b>Despite</b> the fact that…');
+  K('The flight was delayed ___ [the engine needed repairs].', 'M', 'S = <i>the engine</i>, V chính = <b>needed</b>' + TOLT + ': <b>because</b> the engine needed repairs.');
+  K('The designer will revise the plan ___ [the manager requests changes].', 'M', '<i>requests</i> đứng ngay sau chủ ngữ <i>the manager</i>, phía sau có tân ngữ <i>changes</i> → là V chính, không phải danh từ số nhiều' + TOLT + ': <b>if</b> the manager requests changes.');
+  K('The museum has been closed ___ [last Monday].', 'N', 'Mốc thời gian, không có V chính' + TOGT + ': <b>since</b> last Monday.');
+  K('___ [the documents were submitted last week], the committee has not made a decision yet.', 'M', 'S = <i>the documents</i>, V chính = <b>were submitted</b> (bị động: be + V3)' + TOLT + ': <b>Although</b> the documents were submitted…');
+  K('___ [his long experience in sales], Mr. Diaz was promoted quickly.', 'N', '<i>his</i> + tính từ + danh từ chính <b>experience</b> + cụm giới từ <i>in sales</i>. Không có V chính' + TOGT + ': <b>Because of</b> his long experience…');
+  K('___ [the heavy rain stopped], the concert began.', 'M', 'S = <i>the heavy rain</i>, V chính = <b>stopped</b>' + TOLT + ': <b>After / When / Once</b> the heavy rain stopped…');
+  K('___ [he has long experience in sales], Mr. Diaz was promoted quickly.', 'M', 'Đại từ chủ ngữ <i>he</i> + V chính <b>has</b>' + TOLT + ': <b>Because</b> he has long experience…');
+  K('Employees must wear safety helmets ___ [their shifts in the factory].', 'N', '<i>their</i> + danh từ chính <b>shifts</b> (ca làm) + cụm giới từ <i>in the factory</i>. Không có V chính' + TOGT + ': <b>during</b> their shifts…');
+  K('The flight was delayed ___ [a technical problem with the engine].', 'N', 'a + tính từ + danh từ chính <b>problem</b>; <i>with the engine</i> chỉ bổ nghĩa thêm. Không có V chính' + TOGT + ': <b>due to / because of</b> a technical problem…');
+  K('The museum has been closed ___ [a water pipe broke last Monday].', 'M', 'S = <i>a water pipe</i>, V chính = <b>broke</b> (quá khứ của break)' + TOLT + ': <b>since</b> a water pipe broke… (since vừa là giới từ vừa là liên từ).');
+  K('___ [the manager\'s requests for changes], the designer revised the plan.', 'N', 'Có <i>the manager\'s</i> (sở hữu cách) đứng trước → <b>requests</b> là danh từ. Không có V chính' + TOGT + ': <b>Because of</b> the manager\'s requests…');
+  K('___ [Ms. Kim had reviewed the contract carefully], she signed it.', 'M', 'S = <i>Ms. Kim</i>, V chính = <b>had reviewed</b>' + TOLT + ': <b>After</b> Ms. Kim had reviewed…');
+  K('___ [reviewing the contract carefully], Ms. Kim signed it.', 'N', 'Mở đầu bằng V-ing, không có chủ ngữ riêng → cụm V-ing → đi với giới từ: <b>After</b> reviewing the contract…');
+  K('___ [the delay in shipping], the order arrived on time.', 'N', '<i>delay</i> đứng sau <i>the</i> → là danh từ. Không có V chính' + TOGT + ': <b>Despite</b> the delay…');
+
+  C('___ the heavy rain that fell overnight, the marathon started on time.', ['Despite', 'Although', 'However', 'Because'], 'A', 'Phía sau có <i>fell</i>, nhưng <i>fell</i> thuộc phần <i>that fell overnight</i> bổ nghĩa cho <i>rain</i>. Danh từ chính là <b>rain</b>' + TOGT + '. Nghĩa “mặc dù mưa, vẫn bắt đầu đúng giờ” → <b>Despite</b>.');
+  C('___ the number of people who signed up for the workshop was small, the organizers held it as planned.', ['Although', 'Despite', 'Because of', 'However'], 'A', 'Chủ ngữ dài <i>the number of people who signed up for the workshop</i>, V chính là <b>was</b>' + TOLT + '. Nghĩa trái ngược (ít người nhưng vẫn tổ chức) → <b>Although</b>. <i>Despite, Because of</i> là giới từ; <i>However</i> là trạng từ nối.');
+  C('The seminar was cancelled ___ the fact that only a few people registered.', ['due to', 'because', 'since', 'although'], 'A', 'Sau chỗ trống là <i>the fact that…</i>: danh từ chính là <b>fact</b>, phần <i>that…</i> chỉ giải thích cho fact' + TOGT + '. Nghĩa “vì” → <b>due to</b>. <i>because, since, although</i> là liên từ, phải có mệnh đề đi ngay sau.');
+  C('___ waiting for the client, Mr. Ito checked his e-mail.', ['While', 'During', 'Although', 'Because'], 'A', 'Phía sau là V-ing. <b>While</b> + V-ing được (= While he was waiting; bỏ chủ ngữ vì hai vế cùng là Mr. Ito). <i>During</i> chỉ đi với danh từ, không đi với V-ing. <i>Because</i> không rút gọn với V-ing; <i>Although</i> sai nghĩa.');
+  C('Applicants may not contact the office ___ the waiting period.', ['during', 'while', 'although', 'unless'], 'A', '<i>waiting</i> đứng trước danh từ chính <b>period</b>, chỉ là từ bổ nghĩa' + TOGT + ': <b>during</b> the waiting period. <i>while, although, unless</i> là liên từ.');
+  C('___ approved by the board, the new policy will take effect in May.', ['Once', 'Despite', 'During', 'Because of'], 'A', 'Phía sau là V3 <i>approved</i>, không có chủ ngữ: đây là dạng rút gọn của <i>Once it is approved</i> (chủ ngữ trùng với vế sau: the new policy). Chỉ liên từ như <b>once / when / if / unless</b> mới rút gọn kiểu này. <i>Despite, During, Because of</i> không đi với V3.');
+  C('Please call the help desk ___ necessary.', ['if', 'despite', 'during', 'because of'], 'A', '<b>if necessary</b> = if it is necessary (nếu cần). Liên từ + tính từ là dạng rút gọn hay gặp: <i>if necessary, if possible, when possible</i>. Giới từ không đi với một tính từ đứng một mình.');
+  C('Ms. Lopez has worked at the bank ___ graduating from university.', ['since', 'during', 'while', 'until'], 'A', 'Phía sau là V-ing, câu dùng hiện tại hoàn thành <i>has worked</i> → <b>since</b> + V-ing (kể từ khi tốt nghiệp). <i>during</i> không đi với V-ing; <i>while, until</i> không hợp nghĩa với hiện tại hoàn thành ở đây.');
+  C('___ the decision made by the board, all branches will close at 6 p.m.', ['Because of', 'Because', 'Although', 'Unless'], 'A', '<i>made</i> đứng ngay sau danh từ, không có <i>be</i>, phía sau là <i>by the board</i> → V3 bổ nghĩa (= the decision <i>that was</i> made by the board), không phải V chính. Danh từ chính <b>decision</b>' + TOGT + ' → <b>Because of</b>.');
+  C('___ the board has decided to cut costs, all branches will close at 6 p.m.', ['Since', 'Due to', 'Despite', 'Because of'], 'A', 'S = <i>the board</i>, V chính = <b>has decided</b>' + TOLT + '. Nghĩa “vì” → <b>Since</b>. Ba đáp án còn lại là giới từ.');
+  C('___ the client approves the design, we will start production.', ['Once', 'Upon', 'Following', 'During'], 'A', '<i>approves</i> đứng ngay sau chủ ngữ <i>the client</i>, có tân ngữ <i>the design</i> → V chính' + TOLT + ': <b>Once</b> (một khi). <i>Upon, Following, During</i> là giới từ. Để ý: sau <i>once</i> nói về tương lai vẫn dùng hiện tại (<i>approves</i>).');
+  C('___ the client\'s approval of the design, we will start production.', ['After', 'Once', 'As soon as', 'Unless'], 'A', '<i>the client\'s approval</i>: danh từ chính <b>approval</b>, không có V chính → cần từ đi được với cụm danh từ. Chỉ <b>After</b> vừa là liên từ vừa là giới từ; <i>Once, As soon as, Unless</i> chỉ là liên từ.');
+  C('___ his lack of experience, Mr. Hall was hired as a team leader.', ['Despite', 'Although', 'Even though', 'However'], 'A', '<i>his</i> + danh từ chính <b>lack</b> + <i>of experience</i>' + TOGT + '. Nghĩa “mặc dù thiếu kinh nghiệm” → <b>Despite</b>.');
+  C('___ he lacked experience, Mr. Hall was hired as a team leader.', ['Although', 'Despite', 'In spite of', 'However'], 'A', 'Đại từ chủ ngữ <i>he</i> + V chính <b>lacked</b> (<i>lack</i> vừa là danh từ vừa là động từ)' + TOLT + ' → <b>Although</b>.');
+  C('The store will remain closed ___ the renovation is complete.', ['until', 'during', 'by', 'because of'], 'A', 'S = <i>the renovation</i>, V chính = <b>is</b>' + TOLT + ': <b>until</b> (cho đến khi). <i>during, because of</i> là giới từ; <i>by</i> (hạn chót) cũng là giới từ, không đi với mệnh đề.');
+  C('Visitors must sign in at the front desk ___ entering the building.', ['before', 'during', 'although', 'because'], 'A', 'Phía sau là V-ing <i>entering the building</i> → <b>before</b> + V-ing (trước khi vào). <i>during</i> không đi với V-ing; <i>although, because</i> cần mệnh đề đầy đủ.');
+  C('___ there were several complaints, the manager did not change the menu.', ['Although', 'Despite', 'Because of', 'During'], 'A', '<i>there were</i> → có V chính' + TOLT + '. Nghĩa trái ngược (có phàn nàn nhưng không đổi) → <b>Although</b>.');
+  C('___ several complaints from customers, the restaurant changed its menu.', ['Because of', 'Because', 'Although', 'Since'], 'A', 'Lượng từ <i>several</i> + danh từ chính <b>complaints</b> + <i>from customers</i>' + TOGT + '. Nghĩa “vì” → <b>Because of</b>. <i>Since</i> chỉ đi với cụm danh từ khi nghĩa là “kể từ” (since 2020), không hợp ở đây.');
+  C('The project was a success ___ the small budget it was given.', ['despite', 'although', 'even though', 'but'], 'A', 'Phía sau có <i>it was given</i>, nhưng đây là phần bổ nghĩa đã lược <i>that</i>: the small budget <i>(that)</i> it was given = khoản ngân sách nhỏ mà dự án được cấp. Danh từ chính vẫn là <b>budget</b>' + TOGT + ' → <b>despite</b>. Mẹo: ngay sau một danh từ lại có S + V mà không có liên từ → thường là phần bổ nghĩa bị lược <i>that</i>.');
+  C('___ the shipment arrives, please inspect it carefully.', ['As soon as', 'Upon', 'During', 'Prior to'], 'A', 'S = <i>the shipment</i>, V chính = <b>arrives</b>' + TOLT + ': <b>As soon as</b> (ngay khi). <i>Upon, During, Prior to</i> là giới từ.');
+
   G.LESSONS.push(LESSON);
-  SETQ.concat(EXTRA_Q).forEach(function (q) { LESSON.questions.push(q); });
+  SETQ.concat(EXTRA_Q, NDQ).forEach(function (q) { LESSON.questions.push(q); });
 
   var GUIDE =
     '<p>47 câu chia làm 4 phần, đúng thứ tự trong đề. Mỗi câu làm theo 3 bước:</p>' +
@@ -215,7 +332,18 @@
     '</ol>' +
     '<p class="tip">⚠️ Phần “Chọn đáp án” có câu 12 và câu 21 chấp nhận 2 đáp án; xem giải thích ở từng câu.</p>';
 
+  var GUIDE_ND =
+    '<p>44 câu chia làm 2 phần:</p>' +
+    '<ol class="steps">' +
+    '<li><b>Phần 1 – Nhận diện (24 câu):</b> chỉ cần trả lời phần in đậm sau chỗ trống là mệnh đề hay cụm danh từ / V-ing. Chưa phải chọn từ.</li>' +
+    '<li><b>Phần 2 – Chọn từ (20 câu):</b> nhận diện phía sau trước, rồi mới chọn liên từ hay giới từ theo nghĩa.</li>' +
+    '</ol>' +
+    '<p>Cách nhận diện: cắt phần phía sau (tới dấu phẩy hoặc hết câu) → tìm V chia thì đi với danh từ chính → có thì là <b>mệnh đề</b>, không có là <b>cụm danh từ / V-ing</b>.</p>' +
+    '<p class="tip">⚠️ Đừng bị lừa bởi V nằm trong phần <i>who / which / that…</i>, V3 đứng ngay sau danh từ hay <i>the fact that…</i>: những phần đó vẫn thuộc một cụm danh từ. Ngược lại, chủ ngữ dài vẫn có thể là đầu một mệnh đề: đọc tới hết rồi mới kết luận.</p>';
+
   var at = G.SETS.length;
   for (var i = 0; i < G.SETS.length; i++) if (G.SETS[i].id === 'phanloai') at = i + 1;
-  G.SETS.splice(at, 0, { id: 'lientu', icon: '🔗', title: 'Bài tập Liên từ', short: 'Đúng thứ tự như đề gốc', questions: SETQ, guide: GUIDE });
+  G.SETS.splice(at, 0,
+    { id: 'nhandien', icon: '🔍', title: 'Nhận biết: cụm danh từ hay mệnh đề?', short: 'Nhìn phía sau chỗ trống rồi chọn từ nối', questions: NDQ, guide: GUIDE_ND },
+    { id: 'lientu', icon: '🔗', title: 'Bài tập Liên từ', short: 'Đúng thứ tự như đề gốc', questions: SETQ, guide: GUIDE });
 })();
