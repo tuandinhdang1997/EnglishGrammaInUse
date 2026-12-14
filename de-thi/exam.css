@@ -1,0 +1,46 @@
+/* Trang luyện đề: dùng chung ../css/style.css của Vườn ngữ pháp, file này chỉ thêm phần riêng */
+
+/* danh sách đề */
+.exam-card { transition: transform 0.1s; }
+.exam-card:hover { transform: translateY(-2px); }
+.type-list { margin-top: 22px; }
+.topbar a { white-space: nowrap; }
+
+/* thanh tiến độ dính trên đầu khi cuộn */
+.intro { margin-top: 8px; }
+.exam-bar {
+  position: sticky; top: 57px; z-index: 15;
+  display: flex; align-items: center; gap: 12px;
+  margin: 14px 0 10px; padding: 10px 14px;
+  background: var(--card); border: 2px solid var(--line); border-radius: 16px; box-shadow: var(--shadow);
+  font-weight: 800;
+}
+.exam-bar .progress { min-width: 60px; }
+.exam-bar .score { white-space: nowrap; }
+.exam-bar .btn { white-space: nowrap; }
+.exam-tools { align-items: center; justify-content: space-between; margin: 0 0 16px; }
+
+/* từng câu */
+.q { margin-bottom: 14px; scroll-margin-top: 140px; }
+.q.ok { border-color: var(--mint); }
+.q.no { border-color: var(--coral); }
+.q .stem { font-size: 1.1rem; font-weight: 700; margin-bottom: 12px; }
+.q .qn { margin-right: 4px; color: var(--muted); }
+.q .blank { min-width: 60px; }
+.q .opts { grid-template-columns: 1fr 1fr; }
+.q .opt { padding: 10px 14px; font-size: 1rem; }
+.q.quiet .opt.wrong { animation: none; }
+.q .fb { margin: 14px 0 0; }
+.q .fb p { margin-bottom: 6px; }
+#qs.only-wrong .q:not(.no) { display: none; }
+
+/* kết quả */
+.by-type { max-width: 440px; margin: 16px auto; text-align: left; }
+.by-type td:last-child, .by-type th:last-child { text-align: right; white-space: nowrap; }
+
+@media (max-width: 640px) {
+  .exam-bar { gap: 8px; padding: 8px 10px; font-size: 0.9rem; }
+  .q .stem { font-size: 1.02rem; }
+  .q .opts { gap: 8px; }
+  .q .opt { padding: 9px 10px; gap: 8px; }
+}

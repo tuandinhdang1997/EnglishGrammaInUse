@@ -128,6 +128,7 @@
 
     html += '<section class="extras">' +
       '<a class="card link" href="#/so-do"><span class="big-ico">🧭</span><div><h3>Sơ đồ tổng</h3><p class="muted">Các bước xử lý mọi câu chia động từ trên một trang</p></div></a>' +
+      '<a class="card link" href="de-thi/"><span class="big-ico">📝</span><div><h3>Luyện đề tổng hợp</h3><p class="muted">10 đề × 60 câu TOEIC Part 5, các dạng trộn lẫn, chọn đáp án là có lời giải ngay</p></div></a>' +
       '</section>' +
       '<footer class="foot">' +
       '<label class="switch"><input type="checkbox" id="unlockAll"' + (state.unlockAll ? ' checked' : '') + '> Mở khóa tất cả bài (học tự do)</label>' +

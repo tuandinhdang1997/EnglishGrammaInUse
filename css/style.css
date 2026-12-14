@@ -138,7 +138,7 @@ button { font: inherit; color: inherit; cursor: pointer; -webkit-tap-highlight-c
 .stone.done .status { color: var(--mint-d); }
 @keyframes pulse { 50% { transform: scale(1.07); } }
 
-.extras { margin-top: 26px; }
+.extras { margin-top: 26px; display: grid; gap: 14px; }
 .card.link { display: flex; gap: 16px; align-items: center; transition: transform 0.1s; }
 .card.link:hover { transform: translateY(-2px); }
 .card.link p { margin: 0; }
