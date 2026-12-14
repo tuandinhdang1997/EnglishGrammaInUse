@@ -32,6 +32,7 @@
 .q.quiet .opt.wrong { animation: none; }
 .q .fb { margin: 14px 0 0; }
 .q .fb p { margin-bottom: 6px; }
+.q .fb .why-3 { margin-top: 8px; padding-top: 8px; border-top: 2px dashed rgba(74, 59, 92, 0.12); }
 #qs.only-wrong .q:not(.no) { display: none; }
 
 /* kết quả */

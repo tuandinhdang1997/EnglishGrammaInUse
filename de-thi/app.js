@@ -34,6 +34,16 @@
   }
   function pct(x, total) { return Math.round(x / total * 100); }
 
+  // Lời giải gồm các dòng "Vì sao đúng: …", "Vì sao sai: …", "Nghĩa: …": mỗi dòng một đoạn, nhãn in đậm
+  function whyHtml(why) {
+    return why.split('\n').map(function (line) {
+      var m = /^(Vì sao đúng|Vì sao sai|Nghĩa):\s*/.exec(line);
+      return m
+        ? '<p class="why-' + (['Vì sao đúng', 'Vì sao sai', 'Nghĩa'].indexOf(m[1]) + 1) + '"><b>' + m[1] + ':</b> ' + esc(line.slice(m[0].length)) + '</p>'
+        : '<p>' + esc(line) + '</p>';
+    }).join('');
+  }
+
   function tally(ex, a) {
     var done = 0, right = 0;
     ex.qs.forEach(function (q, i) {
@@ -140,7 +150,7 @@
       box.insertAdjacentHTML('beforeend', '<div class="fb ' + (ok ? 'ok' : 'no') + '" role="status">' +
         '<p class="verdict">' + (ok ? '✅ Chính xác!' : '❌ Chưa đúng. Đáp án: ' + LETTERS[q.ans] + '. ' + esc(right)) + '</p>' +
         '<p><span class="chip">' + esc(TYPES[q.type]) + '</span></p>' +
-        '<p>' + esc(q.why) + '</p></div>');
+        whyHtml(q.why) + '</div>');
     }
 
     function paint() {
